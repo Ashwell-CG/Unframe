@@ -190,22 +190,6 @@ grep -rlE '<pattern>' <sources-dir> | python -I analysis/scripts/serfields.py <s
 - Research findings come from static analysis of obfuscated code and a single emulator session, so parts of them are inferred rather than confirmed. Findings in the phase 1–3 documents are labelled VERIFIED, INFERRED or UNKNOWN.
 - No performance numbers have been measured for Unframe.
 
-## Contributors
+## Author
 
-| Contributor | Role | Profile |
-|---|---|---|
-| Ashwell | Project owner and developer | [Ashwell-CG](https://github.com/Ashwell-CG) |
-| Second developer | Developer | Name and GitHub profile to be added by the maintainers |
-
-Human authorship is recorded in the Git history. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
-
-## AI-Assisted Development
-
-Unframe is developed with AI assistance. [Claude](https://www.anthropic.com/claude), a model made by [Anthropic](https://www.anthropic.com), works alongside the developers through Claude Code. Its contributions cover:
-
-- platform research and the architecture documents in [analysis/](analysis/)
-- application architecture and implementation
-- debugging and testing
-- documentation
-
-AI-assisted changes go through the same pull-request review as any other change, and the maintainers stay responsible for what is merged. Commits where Claude materially contributed carry a `Co-Authored-By: Claude <noreply@anthropic.com>` trailer, so GitHub lists Claude as a co-author. Earlier commits were not rewritten and may not carry it. The policy is in [CONTRIBUTING.md](CONTRIBUTING.md#ai-assisted-development).
+Ashwell. GitHub: [Ashwell-CG](https://github.com/Ashwell-CG)
