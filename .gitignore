@@ -1,0 +1,21 @@
+# Allowlist: only our own analysis outputs are tracked.
+# Never commit the original XAPK, decompiled SCRL code/resources/assets, or third-party tools.
+/*
+!/.gitignore
+!/README.md
+!/.claude/
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/
+!/analysis/
+
+# Proprietary / large extracted material
+/analysis/02-static/xapk/
+/analysis/02-static/jadx/
+/analysis/02-static/apktool/
+/analysis/02-static/native/
+/analysis/02-static/jadx.log
+/analysis/**/*.apk
+/analysis/**/*.xapk
+/analysis/**/*.so
+/analysis/**/*.dex

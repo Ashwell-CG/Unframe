@@ -1,0 +1,1878 @@
+{
+ "com.appostrophe.scrl.repo.template.api.model.ApiFlipAxes": {
+  "fields": [
+   "vertical",
+   "horizontal"
+  ],
+  "file": "defpackage\\kw.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.FlipAxes": {
+  "fields": [
+   "vertical",
+   "horizontal"
+  ],
+  "file": "defpackage\\vb4.java"
+ },
+ "com.appostrophe.scrl.common.domain.PaywallSource.Onboarding": {
+  "fields": [
+   "scheduleExpiryNotification"
+  ],
+  "file": "defpackage\\nd8.java"
+ },
+ "com.appostrophe.scrl.integration.ui.account.signInOrUpOtp.SavedState": {
+  "fields": [
+   "resendCountDown",
+   "oneTimePassword"
+  ],
+  "file": "defpackage\\b0a.java"
+ },
+ "com.scrl.shared.core.color.SolidColor": {
+  "fields": [
+   "colorspace",
+   "components"
+  ],
+  "file": "defpackage\\vya.java"
+ },
+ "com.appostrophe.scrl.integration.client.value.ValueClientImpl.ValueResponse": {
+  "fields": [
+   "success"
+  ],
+  "file": "defpackage\\ppc.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.BackgroundColorData": {
+  "fields": [
+   "solid"
+  ],
+  "file": "defpackage\\wn0.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiBackgroundColorData": {
+  "fields": [
+   "solid"
+  ],
+  "file": "defpackage\\wu.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.text.CanvasTextViewItemData": {
+  "fields": [
+   "alignment",
+   "fontType",
+   "textStyleRanges",
+   "textAlignment",
+   "lineHeight",
+   "fontId",
+   "textBackgroundSettings",
+   "shadowSettings",
+   "linearMetrics"
+  ],
+  "file": "defpackage\\ii1.java"
+ },
+ "com.appostrophe.scrl.integration.ui.help.HelpAppContext": {
+  "fields": [
+   "language",
+   "appVersion",
+   "buildNumber",
+   "osVersion",
+   "deviceModel",
+   "premium",
+   "purchaseSource",
+   "purchaseSources",
+   "limits",
+   "ids",
+   "type",
+   "bridgeVersion",
+   "platform",
+   "presentation",
+   "appUpToDate",
+   "actions"
+  ],
+  "file": "defpackage\\r25.java"
+ },
+ "com.appostrophe.scrl.common.domain.shape.Shape.Line": {
+  "fields": [
+   "id",
+   "lineCaps"
+  ],
+  "file": "defpackage\\xha.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.GeometryPropertiesData": {
+  "fields": [
+   "shapeType",
+   "edges",
+   "innerRadiusRatio",
+   "cornerRadiusModel",
+   "svg",
+   "rotation",
+   "background",
+   "shapeBackendId",
+   "flipAxes",
+   "borderSettings"
+  ],
+  "file": "defpackage\\xu4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.CanvasItemData": {
+  "fields": [
+   "type",
+   "templateImageView",
+   "templateBoundingView",
+   "canvasImageView",
+   "frameViewData",
+   "canvasTextViewData",
+   "gridViewData",
+   "gridSlotViewData",
+   "videoViewData",
+   "canvasShapeViewData",
+   "lineViewData",
+   "viewHash"
+  ],
+  "file": "defpackage\\se1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateItemDataViewModel": {
+  "fields": [
+   "id",
+   "subviews",
+   "bounds",
+   "transform",
+   "savedContentOffset",
+   "savedZoomScale",
+   "tag",
+   "contentMode",
+   "image",
+   "originalImage",
+   "mask",
+   "filter",
+   "container",
+   "imageView",
+   "itemView",
+   "rotationView",
+   "isOverlay",
+   "cutOutAutomaticallyAfterAddingPhoto",
+   "isFlippedHorizontally",
+   "isFlippedVertically",
+   "corner_radius_absolute",
+   "cornerRadiusSettings",
+   "borderSettings",
+   "shadowSettings",
+   "grid_id",
+   "gridSlotId",
+   "grid_slot_corner_radius_absolute",
+   "grid_slot_corner_radius",
+   "grid_slot_border",
+   "grid_slots",
+   "inset",
+   "is_premium",
+   "movable_anchors",
+   "spacing",
+   "parsedTextData",
+   "isLocked",
+   "isWatermark",
+   "alpha",
+   "geometryProperties",
+   "lineProperties",
+   "widthMode",
+   "jsonString",
+   "verticalAnchor",
+   "textBackgroundSettings",
+   "sticker_color",
+   "overlay_color_mode"
+  ],
+  "file": "defpackage\\c00.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateItemDataViewModel": {
+  "fields": [
+   "id",
+   "subviews",
+   "bounds",
+   "transform",
+   "savedContentOffset",
+   "savedZoomScale",
+   "tag",
+   "contentMode",
+   "image",
+   "originalImage",
+   "mask",
+   "filter",
+   "container",
+   "imageView",
+   "itemView",
+   "rotationView",
+   "isOverlay",
+   "cutOutAutomaticallyAfterAddingPhoto",
+   "isFlippedHorizontally",
+   "isFlippedVertically",
+   "borderSettings",
+   "shadowSettings",
+   "corner_radius_absolute",
+   "grid_id",
+   "gridSlotId",
+   "grid_slot_corner_radius_absolute",
+   "grid_slot_border",
+   "grid_slots",
+   "inset",
+   "is_premium",
+   "movable_anchors",
+   "spacing",
+   "parsedTextData",
+   "isLocked",
+   "isWatermark",
+   "alpha",
+   "geometryProperties",
+   "lineProperties",
+   "widthMode",
+   "verticalAnchor",
+   "textBackgroundSettings",
+   "textViewData",
+   "stickerColor",
+   "overlayColorMode"
+  ],
+  "file": "defpackage\\bqb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiExportedTemplatesHistory.ApiDateExportedTemplate.ApiTemplateId": {
+  "fields": [
+   "id",
+   "template_id"
+  ],
+  "file": "defpackage\\aw.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.me.MeRequest": {
+  "fields": [
+   "revenueCatId",
+   "platform"
+  ],
+  "file": "defpackage\\c27.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.MediaUrl": {
+  "fields": [
+   "remote_url",
+   "save_as"
+  ],
+  "file": "defpackage\\d67.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateDataMetaDataThumbnail": {
+  "fields": [
+   "url"
+  ],
+  "file": "defpackage\\fnb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiPatternData": {
+  "fields": [
+   "patternUrl"
+  ],
+  "file": "defpackage\\fy.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.ColorData": {
+  "fields": [
+   "alpha",
+   "red",
+   "green",
+   "blue"
+  ],
+  "file": "defpackage\\iu1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiPositionRelativeToSlot": {
+  "fields": [
+   "share_of_slot"
+  ],
+  "file": "defpackage\\iy.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.Uri": {
+  "fields": [
+   "uri"
+  ],
+  "file": "defpackage\\k23.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.generic.GenericResponse": {
+  "fields": [
+   "success"
+  ],
+  "file": "defpackage\\ju4.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.generic.SessionTokenResponse": {
+  "fields": [
+   "sessionToken"
+  ],
+  "file": "defpackage\\kca.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiColorData": {
+  "fields": [
+   "alpha",
+   "red",
+   "green",
+   "blue"
+  ],
+  "file": "defpackage\\mv.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.signInOrUp.SignInOrUpRequest": {
+  "fields": [
+   "pkceCodeChallenge",
+   "method"
+  ],
+  "file": "defpackage\\ooa.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiMediaUrl": {
+  "fields": [
+   "remote_url",
+   "save_as"
+  ],
+  "file": "defpackage\\ox.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiCorner": {
+  "fields": [
+   "x_anchor_id",
+   "y_anchor_id"
+  ],
+  "file": "defpackage\\pv.java"
+ },
+ "com.appostrophe.scrl.common.domain.PaywallSource.Shape": {
+  "fields": [
+   "category"
+  ],
+  "file": "defpackage\\sd8.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.PositionRelativeToSlot": {
+  "fields": [
+   "share_of_slot"
+  ],
+  "file": "defpackage\\tr8.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiForegroundColorJson": {
+  "fields": [
+   "red",
+   "green",
+   "blue",
+   "alpha"
+  ],
+  "file": "defpackage\\tw.java"
+ },
+ "com.appostrophe.scrl.integration.ui.editor.nav.StyleColorPickerKey": {
+  "fields": [
+   "itemId"
+  ],
+  "file": "defpackage\\vab.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.PatternData": {
+  "fields": [
+   "patternUrl"
+  ],
+  "file": "defpackage\\w98.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.gridslot.Corner": {
+  "fields": [
+   "x_anchor_id",
+   "y_anchor_id"
+  ],
+  "file": "defpackage\\xd2.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.data.Subscription.Entitlement": {
+  "fields": [
+   "entitlement_id"
+  ],
+  "file": "defpackage\\ydb.java"
+ },
+ "com.scrl.shared.domain.nodes.Easing": {
+  "fields": [
+   "x1",
+   "y1",
+   "x2",
+   "y2"
+  ],
+  "file": "defpackage\\cf3.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.CornerRadiusModelData": {
+  "fields": [
+   "topLeft",
+   "bottomRight",
+   "topRight",
+   "bottomLeft",
+   "all",
+   "individualEnabled"
+  ],
+  "file": "defpackage\\he2.java"
+ },
+ "com.scrl.shared.domain.nodes.GridLayout": {
+  "fields": [
+   "inset",
+   "gap"
+  ],
+  "file": "defpackage\\hy4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.CornerRadius": {
+  "fields": [
+   "topLeft",
+   "topRight",
+   "bottomLeft",
+   "bottomRight",
+   "all",
+   "isIndividual"
+  ],
+  "file": "defpackage\\ig1.java"
+ },
+ "com.scrl.shared.core.Vector": {
+  "fields": [
+   "x",
+   "y"
+  ],
+  "file": "defpackage\\irc.java"
+ },
+ "com.appostrophe.scrl.common.model.PremiumIds": {
+  "fields": [
+   "id"
+  ],
+  "file": "defpackage\\nu8.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiCornerRadiusModelData": {
+  "fields": [
+   "topLeft",
+   "bottomRight",
+   "topRight",
+   "bottomLeft",
+   "all",
+   "individualEnabled"
+  ],
+  "file": "defpackage\\sv.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.CanvasItemViewData": {
+  "fields": [
+   "x",
+   "y",
+   "rotation",
+   "scale",
+   "width",
+   "height",
+   "flipX",
+   "flipY",
+   "isLocked",
+   "aspectRatioLocked"
+  ],
+  "file": "defpackage\\ye1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.SolidColorData": {
+  "fields": [
+   "colorspace",
+   "components"
+  ],
+  "file": "defpackage\\zya.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.data.User": {
+  "fields": [
+   "userId",
+   "firstName",
+   "lastName"
+  ],
+  "file": "defpackage\\anc.java"
+ },
+ "com.scrl.shared.domain.nodes.CornerRadius": {
+  "fields": [
+   "topLeft",
+   "topRight",
+   "bottomRight",
+   "bottomLeft",
+   "uniform",
+   "isUniform"
+  ],
+  "file": "defpackage\\ee2.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.SlideTemplatesResponse": {
+  "fields": [
+   "success",
+   "slide_templates"
+  ],
+  "file": "defpackage\\eva.java"
+ },
+ "com.appostrophe.scrl.common.domain.PaywallSource.Border": {
+  "fields": [
+   "setting",
+   "itemType"
+  ],
+  "file": "defpackage\\fd8.java"
+ },
+ "com.appostrophe.scrl.repo.sticker.model.StickersResponse": {
+  "fields": [
+   "success",
+   "categories"
+  ],
+  "file": "defpackage\\g6b.java"
+ },
+ "com.appostrophe.scrl.common.domain.user.UserInfo": {
+  "fields": [
+   "userId",
+   "firstName",
+   "lastName"
+  ],
+  "file": "defpackage\\jnc.java"
+ },
+ "com.appostrophe.scrl.common.domain.user.SignUpInfo": {
+  "fields": [
+   "firstName",
+   "lastName"
+  ],
+  "file": "defpackage\\kpa.java"
+ },
+ "com.scrl.shared.domain.nodes.Filter": {
+  "fields": [
+   "id",
+   "strength"
+  ],
+  "file": "defpackage\\m84.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateInfo.ImageSet": {
+  "fields": [
+   "id",
+   "url"
+  ],
+  "file": "defpackage\\oz.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.Main.Templates.TemplateExplorer": {
+  "fields": [
+   "categoryName",
+   "displayName"
+  ],
+  "file": "defpackage\\p13.java"
+ },
+ "com.appostrophe.scrl.lib.persistance.model.RemoteConfigOverrides": {
+  "fields": [
+   "overrides"
+  ],
+  "file": "defpackage\\pf9.java"
+ },
+ "com.appostrophe.scrl.integration.ui.help.HelpAppContext.Ids": {
+  "fields": [
+   "billingId",
+   "analyticsId",
+   "accountId"
+  ],
+  "file": "defpackage\\t25.java"
+ },
+ "com.appostrophe.scrl.repo.sticker.model.SearchStickersResponse": {
+  "fields": [
+   "success",
+   "items"
+  ],
+  "file": "defpackage\\t5a.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.gridslot.Corners": {
+  "fields": [
+   "bottom_left",
+   "bottom_right",
+   "top_left",
+   "top_right"
+  ],
+  "file": "defpackage\\te2.java"
+ },
+ "com.scrl.shared.font.internal.CatalogDiskCache": {
+  "fields": [
+   "fetched_at_millis",
+   "families"
+  ],
+  "file": "defpackage\\tk1.java"
+ },
+ "com.appostrophe.scrl.repo.shape.model.ShapeResponse": {
+  "fields": [
+   "success",
+   "categories"
+  ],
+  "file": "defpackage\\uka.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.LineCaps": {
+  "fields": [
+   "start"
+  ],
+  "file": "defpackage\\ug1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.TemplatesRequest": {
+  "fields": [
+   "recent_usage"
+  ],
+  "file": "defpackage\\usb.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.CanvasItemDataList": {
+  "fields": [
+   "list"
+  ],
+  "file": "defpackage\\ve1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiCorners": {
+  "fields": [
+   "bottom_left",
+   "bottom_right",
+   "top_left",
+   "top_right"
+  ],
+  "file": "defpackage\\vv.java"
+ },
+ "com.appostrophe.scrl.integration.ui.help.HelpAppContext.Limits": {
+  "fields": [
+   "freeSlides",
+   "premiumSlides",
+   "freeMedia"
+  ],
+  "file": "defpackage\\w25.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.grid.CanvasGridItemViewData": {
+  "fields": [
+   "x",
+   "y",
+   "rotation",
+   "scale",
+   "width",
+   "height",
+   "flipX",
+   "flipY",
+   "spacing",
+   "inset",
+   "borderWidth",
+   "borderColor",
+   "cornerRadius",
+   "opacity",
+   "isLocked",
+   "aspectRatioLocked"
+  ],
+  "file": "defpackage\\wd1.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.generic.SubscriptionsResponse": {
+  "fields": [
+   "subscription"
+  ],
+  "file": "defpackage\\web.java"
+ },
+ "com.appostrophe.scrl.repo.frame.model.api.Frame": {
+  "fields": [
+   "frame"
+  ],
+  "file": "defpackage\\wo4.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateItemDataImage": {
+  "fields": [
+   "url",
+   "id"
+  ],
+  "file": "defpackage\\yz.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.signUpOtp.SignUpOtpRequest": {
+  "fields": [
+   "otp",
+   "pkceCodeVerifiers",
+   "firstName",
+   "lastName",
+   "language",
+   "storeFrontCountry",
+   "platform",
+   "firebaseId",
+   "revenueCatId"
+  ],
+  "file": "defpackage\\zpa.java"
+ },
+ "com.scrl.shared.domain.nodes.Track": {
+  "fields": [
+   "keyframes"
+  ],
+  "file": "defpackage\\aac.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.ShadowData": {
+  "fields": [
+   "isEnabled",
+   "opacity",
+   "radius",
+   "angle",
+   "distance"
+  ],
+  "file": "defpackage\\bha.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiExportedTemplatesHistory.ApiDateExportedTemplate": {
+  "fields": [
+   "date",
+   "templates"
+  ],
+  "file": "defpackage\\zv.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiParsedTextJson": {
+  "fields": [
+   "textString",
+   "formatting"
+  ],
+  "file": "defpackage\\cy.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.signInOtp.SignInOtpRequest": {
+  "fields": [
+   "otp",
+   "pkceCodeVerifiers",
+   "language",
+   "storeFrontCountry",
+   "country",
+   "platform",
+   "firebaseId",
+   "revenueCatId"
+  ],
+  "file": "defpackage\\dpa.java"
+ },
+ "com.appostrophe.scrl.integration.ui.account.signUp.SignUpState": {
+  "fields": [
+   "firstName",
+   "lastName",
+   "firstNameBlank",
+   "isRequiredFilled",
+   "isContinueEnabled"
+  ],
+  "file": "defpackage\\dqa.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiExportedTemplatesHistory": {
+  "fields": [
+   "user_id",
+   "timestamps"
+  ],
+  "file": "defpackage\\yv.java"
+ },
+ "com.scrl.shared.domain.nodes.TextOutline": {
+  "fields": [
+   "width"
+  ],
+  "file": "defpackage\\f1c.java"
+ },
+ "com.appostrophe.scrl.common.domain.shape.Shape.Svg": {
+  "fields": [
+   "id",
+   "url"
+  ],
+  "file": "defpackage\\hia.java"
+ },
+ "com.scrl.shared.domain.Project": {
+  "fields": [
+   "canvases",
+   "assets",
+   "schemaVersion"
+  ],
+  "file": "defpackage\\i09.java"
+ },
+ "com.scrl.shared.domain.Paint.Stop": {
+  "fields": [
+   "location"
+  ],
+  "file": "defpackage\\m38.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.Main.Templates.TemplateDetails": {
+  "fields": [
+   "templateId",
+   "categoryName",
+   "isUserSharedTemplate",
+   "searchQuery"
+  ],
+  "file": "defpackage\\m13.java"
+ },
+ "com.scrl.shared.domain.nodes.Trim": {
+  "fields": [
+   "start"
+  ],
+  "file": "defpackage\\qec.java"
+ },
+ "com.appostrophe.scrl.repo.account.model.Pkce": {
+  "fields": [
+   "codeVerifier",
+   "method",
+   "codeChallenge",
+   "createdAt"
+  ],
+  "file": "defpackage\\tk8.java"
+ },
+ "com.appostrophe.scrl.integration.ui.editor.nav.TextShadowValueKey": {
+  "fields": [
+   "itemId",
+   "background"
+  ],
+  "file": "defpackage\\u1c.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiPagination": {
+  "fields": [
+   "page_size",
+   "next"
+  ],
+  "file": "defpackage\\vx.java"
+ },
+ "com.scrl.shared.image.ShaderScope": {
+  "fields": [
+   "binding"
+  ],
+  "file": "defpackage\\wfa.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateItemDataImage": {
+  "fields": [
+   "url",
+   "id"
+  ],
+  "file": "defpackage\\ypb.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.grid.GridSlots": {
+  "fields": [
+   "grid_id",
+   "grid_slots",
+   "inset",
+   "is_premium",
+   "movable_anchors",
+   "spacing"
+  ],
+  "file": "defpackage\\zy4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.Paint": {
+  "fields": [
+   "fill"
+  ],
+  "file": "defpackage\\ah1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiBorderData": {
+  "fields": [
+   "thickness",
+   "alpha",
+   "position",
+   "dashGap"
+  ],
+  "file": "defpackage\\cv.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.SignInOrUpOtp": {
+  "fields": [
+   "signUpInfo"
+  ],
+  "file": "defpackage\\d23.java"
+ },
+ "com.appostrophe.scrl.integration.ui.help.HelpPageMessage": {
+  "fields": [
+   "type",
+   "url"
+  ],
+  "file": "defpackage\\e35.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateSection.ThumbnailData": {
+  "fields": [
+   "size",
+   "numberOfPanels",
+   "thumbnails"
+  ],
+  "file": "defpackage\\h00.java"
+ },
+ "com.scrl.shared.core.Rect": {
+  "fields": [
+   "size",
+   "angleRadians"
+  ],
+  "file": "defpackage\\ib9.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.BorderData": {
+  "fields": [
+   "thickness",
+   "alpha",
+   "position",
+   "dashGap"
+  ],
+  "file": "defpackage\\ix0.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiCategories": {
+  "fields": [
+   "category",
+   "items"
+  ],
+  "file": "defpackage\\gv.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.text.TextAlignment": {
+  "fields": [
+   "widthMode",
+   "horizontalAlignment",
+   "heightMode"
+  ],
+  "file": "defpackage\\jtb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiShadowData": {
+  "fields": [
+   "isEnabled",
+   "opacity",
+   "radius",
+   "angle",
+   "distance"
+  ],
+  "file": "defpackage\\ly.java"
+ },
+ "com.scrl.shared.image.ShaderEntryPoint": {
+  "fields": [
+   "stage",
+   "parameters",
+   "threadGroupSize",
+   "scope"
+  ],
+  "file": "defpackage\\mfa.java"
+ },
+ "com.scrl.shared.domain.nodes.Fill": {
+  "fields": [
+   "paint",
+   "blendMode",
+   "opacity"
+  ],
+  "file": "defpackage\\n74.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingAttributionPage": {
+  "fields": [
+   "id",
+   "initial_question_id",
+   "questions"
+  ],
+  "file": "defpackage\\ou7.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.CustomizableTemplatesResponse": {
+  "fields": [
+   "articles",
+   "articles_section_order",
+   "banners",
+   "categories",
+   "styles",
+   "success",
+   "videos",
+   "videos_section_order"
+  ],
+  "file": "defpackage\\pm2.java"
+ },
+ "com.scrl.shared.domain.layout.Geometry.Position": {
+  "fields": [
+   "centerX",
+   "centerY"
+  ],
+  "file": "defpackage\\qu4.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.CancelSubscription": {
+  "fields": [
+   "managementUrl"
+  ],
+  "file": "defpackage\\t03.java"
+ },
+ "com.scrl.shared.domain.nodes.Shadow": {
+  "fields": [
+   "enabled",
+   "angleRadians",
+   "distance",
+   "blur",
+   "opacity"
+  ],
+  "file": "defpackage\\sga.java"
+ },
+ "com.scrl.shared.domain.layout.Geometry.Size": {
+  "fields": [
+   "width",
+   "height"
+  ],
+  "file": "defpackage\\tu4.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingFeatureOption": {
+  "fields": [
+   "id",
+   "short_id",
+   "label"
+  ],
+  "file": "defpackage\\uu7.java"
+ },
+ "com.appostrophe.scrl.repo.account.model.AuthSession": {
+  "fields": [
+   "pkceByEmail",
+   "sessionToken"
+  ],
+  "file": "defpackage\\vd0.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.data.Subscription": {
+  "fields": [
+   "activeEntitlements"
+  ],
+  "file": "defpackage\\wdb.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingStyleOption": {
+  "fields": [
+   "id",
+   "short_id",
+   "image"
+  ],
+  "file": "defpackage\\xv7.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateImageViewData": {
+  "fields": [
+   "itemData"
+  ],
+  "file": "defpackage\\spb.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateItemData": {
+  "fields": [
+   "type",
+   "viewModel"
+  ],
+  "file": "defpackage\\vpb.java"
+ },
+ "com.appostrophe.scrl.repo.sticker.model.api.ApiStickerCategory": {
+  "fields": [
+   "translated_title",
+   "thumbnail_url",
+   "items",
+   "is_available"
+  ],
+  "file": "defpackage\\az.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.ParsedTextData": {
+  "fields": [
+   "font",
+   "alignment"
+  ],
+  "file": "defpackage\\b68.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateDataMetaData": {
+  "fields": [
+   "size",
+   "numberOfPanels",
+   "numberOfItems",
+   "thumbnails",
+   "id",
+   "pack"
+  ],
+  "file": "defpackage\\cnb.java"
+ },
+ "com.appostrophe.scrl.repo.frame.model.api.ApiFrameCategory": {
+  "fields": [
+   "translated_title",
+   "thumbnail_url",
+   "items",
+   "is_available"
+  ],
+  "file": "defpackage\\cx.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiStyle": {
+  "fields": [
+   "can_use_video",
+   "creation_date",
+   "id",
+   "is_available",
+   "order"
+  ],
+  "file": "defpackage\\dz.java"
+ },
+ "com.appostrophe.scrl.repo.account.api.endpoint.me.MeResponse": {
+  "fields": [
+   "user",
+   "subscription"
+  ],
+  "file": "defpackage\\f27.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.Shadow": {
+  "fields": [
+   "isEnabled",
+   "paint",
+   "opacity",
+   "radius",
+   "angle",
+   "distance"
+  ],
+  "file": "defpackage\\gh1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.text.CanvasTextViewData": {
+  "fields": [
+   "itemViewData",
+   "canvasTextViewItemData"
+  ],
+  "file": "defpackage\\fi1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.TemplateSectionsResponse": {
+  "fields": [
+   "translated_title",
+   "id",
+   "items"
+  ],
+  "file": "defpackage\\nrb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiVideo": {
+  "fields": [
+   "creation_date",
+   "id",
+   "is_available",
+   "thumbnail_url",
+   "video_length_seconds"
+  ],
+  "file": "defpackage\\o00.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.media.video.CanvasVideoViewData": {
+  "fields": [
+   "itemViewData",
+   "canvasVideoViewItemData"
+  ],
+  "file": "defpackage\\qi1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.Line": {
+  "fields": [
+   "gap",
+   "dashLength",
+   "thickness",
+   "roundedEnds"
+  ],
+  "file": "defpackage\\rg1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiArticle": {
+  "fields": [
+   "article_url",
+   "category",
+   "creation_date",
+   "excerpt",
+   "id",
+   "is_available",
+   "thumbnail_url"
+  ],
+  "file": "defpackage\\tu.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.ApiSlideTemplate": {
+  "fields": [
+   "id",
+   "thumbnail_url",
+   "is_available",
+   "source_json",
+   "is_premium"
+  ],
+  "file": "defpackage\\uy.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.SearchTemplatesResponse": {
+  "fields": [
+   "success",
+   "items",
+   "pagination"
+  ],
+  "file": "defpackage\\x5a.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.TemplatesResponse": {
+  "fields": [
+   "category_name",
+   "translated_title",
+   "success",
+   "templates"
+  ],
+  "file": "defpackage\\xsb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiParsedTextData": {
+  "fields": [
+   "font",
+   "alignment"
+  ],
+  "file": "defpackage\\yx.java"
+ },
+ "com.appostrophe.scrl.repo.frame.model.api.ApiFrame": {
+  "fields": [
+   "category_id",
+   "thumbnail_url",
+   "source_json",
+   "id",
+   "is_premium",
+   "is_available"
+  ],
+  "file": "defpackage\\zw.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingStylePage": {
+  "fields": [
+   "id",
+   "subtitle",
+   "question",
+   "styles",
+   "attribution_ids"
+  ],
+  "file": "defpackage\\aw7.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.shape.CanvasShapeViewData": {
+  "fields": [
+   "itemViewData",
+   "shape",
+   "styles"
+  ],
+  "file": "defpackage\\bg1.java"
+ },
+ "com.appostrophe.scrl.common.domain.shape.Shape.Programmatic": {
+  "fields": [
+   "id",
+   "shapeType",
+   "edges",
+   "innerRadiusRatio"
+  ],
+  "file": "defpackage\\bia.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateItemData": {
+  "fields": [
+   "type",
+   "viewModel"
+  ],
+  "file": "defpackage\\vz.java"
+ },
+ "com.scrl.shared.domain.nodes.Stroke": {
+  "fields": [
+   "width",
+   "align",
+   "dash"
+  ],
+  "file": "defpackage\\cab.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.grid.GridViewData": {
+  "fields": [
+   "itemViewData",
+   "gridSlots",
+   "gridSlotViewsData"
+  ],
+  "file": "defpackage\\dz4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.shape.CanvasLineViewData": {
+  "fields": [
+   "itemViewData",
+   "shape",
+   "styles"
+  ],
+  "file": "defpackage\\ef1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateSection": {
+  "fields": [
+   "id",
+   "translated_title",
+   "is_available",
+   "creation_date",
+   "thumbnail_url",
+   "gradient_color1",
+   "gradient_color2",
+   "section",
+   "order",
+   "template_category",
+   "thumbnail_data"
+  ],
+  "file": "defpackage\\f00.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingUspPage": {
+  "fields": [
+   "id",
+   "subtitle",
+   "media"
+  ],
+  "file": "defpackage\\fw7.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.CustomizableTemplateResponse": {
+  "fields": [
+   "media_urls",
+   "source_json",
+   "success"
+  ],
+  "file": "defpackage\\mm2.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingAttribution": {
+  "fields": [
+   "id",
+   "shuffle_enabled",
+   "question",
+   "media",
+   "showSignIn",
+   "options",
+   "for_id"
+  ],
+  "file": "defpackage\\lu7.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.grid.MovableAnchor": {
+  "fields": [
+   "anchor_id",
+   "moving_direction_x",
+   "moving_direction_y",
+   "starting_percentual_x",
+   "starting_percentual_y",
+   "current_percentual_x",
+   "current_percentual_y",
+   "y_position_relative_to_slot",
+   "x_position_relative_to_slot"
+  ],
+  "file": "defpackage\\nd7.java"
+ },
+ "com.appostrophe.scrl.lib.alarm.AlarmEntry": {
+  "fields": [
+   "alarmId",
+   "alarmAt",
+   "window"
+  ],
+  "file": "defpackage\\qb.java"
+ },
+ "com.scrl.shared.image.ShaderParameter": {
+  "fields": [
+   "type",
+   "semanticName",
+   "binding",
+   "format"
+  ],
+  "file": "defpackage\\qfa.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.PhotoEdit": {
+  "fields": [
+   "filter",
+   "adjustments"
+  ],
+  "file": "defpackage\\qh8.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingAttributionsOption": {
+  "fields": [
+   "id",
+   "meta_signal_points",
+   "position_override",
+   "with_free_form_option",
+   "free_form_placeholder"
+  ],
+  "file": "defpackage\\ru7.java"
+ },
+ "com.appostrophe.scrl.repo.shape.model.api.ApiShapeCategory": {
+  "fields": [
+   "id",
+   "translated_title",
+   "items",
+   "is_available",
+   "thumbnail_url"
+  ],
+  "file": "defpackage\\ry.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiMovableAnchor": {
+  "fields": [
+   "anchor_id",
+   "moving_direction_x",
+   "moving_direction_y",
+   "starting_percentual_x",
+   "starting_percentual_y",
+   "current_percentual_x",
+   "current_percentual_y",
+   "y_position_relative_to_slot",
+   "x_position_relative_to_slot"
+  ],
+  "file": "defpackage\\sx.java"
+ },
+ "com.appostrophe.scrl.repo.sticker.model.api.ApiSticker": {
+  "fields": [
+   "category_id",
+   "overlay_name",
+   "id",
+   "is_premium",
+   "is_available",
+   "color_mode",
+   "default_color"
+  ],
+  "file": "defpackage\\xy.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.text.TextStyleRange": {
+  "fields": [
+   "start",
+   "strikethrough",
+   "textSizePx",
+   "textColor",
+   "letterSpacing",
+   "fontId",
+   "shadow"
+  ],
+  "file": "defpackage\\z2c.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingLandingPage": {
+  "fields": [
+   "id",
+   "title1",
+   "title2",
+   "subtitle",
+   "media",
+   "signInButton"
+  ],
+  "file": "defpackage\\av7.java"
+ },
+ "com.appostrophe.scrl.integration.ui.editor.nav.PhotoEditorNavKey": {
+  "fields": [
+   "sourceUri",
+   "edit",
+   "projectId"
+  ],
+  "file": "defpackage\\cj8.java"
+ },
+ "com.appostrophe.scrl.lib.navigation.Destination.Editor": {
+  "fields": [
+   "projectId",
+   "templateId",
+   "templateTitle",
+   "skipAd",
+   "isUserSharedTemplate",
+   "mediaItems",
+   "templateSize"
+  ],
+  "file": "defpackage\\c13.java"
+ },
+ "com.scrl.shared.domain.nodes.TextBackground": {
+  "fields": [
+   "enabled",
+   "fill",
+   "cornerRadius",
+   "padding",
+   "perLine",
+   "shadow"
+  ],
+  "file": "defpackage\\dub.java"
+ },
+ "com.appostrophe.scrl.integration.ui.editor.nav.EraseNavKey": {
+  "fields": [
+   "sourceUri",
+   "cutoutUri",
+   "edit",
+   "projectId"
+  ],
+  "file": "defpackage\\iw3.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiGridSlot": {
+  "fields": [
+   "background_color",
+   "column_ids",
+   "corners",
+   "row_ids",
+   "slot_id",
+   "width_percent",
+   "height_percent"
+  ],
+  "file": "defpackage\\ix.java"
+ },
+ "com.scrl.shared.domain.layout.Geometry": {
+  "fields": [
+   "position",
+   "size",
+   "angleRadians"
+  ],
+  "file": "defpackage\\ou4.java"
+ },
+ "com.appostrophe.scrl.integration.ui.editor.nav.CutoutNavKey": {
+  "fields": [
+   "sourceUri",
+   "edit",
+   "projectId"
+  ],
+  "file": "defpackage\\pn2.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.media.video.CanvasVideoViewItemData": {
+  "fields": [
+   "isMuted",
+   "audioAvailable",
+   "videoDuration",
+   "videoWidth",
+   "videoHeight",
+   "cropPanX",
+   "cropPanY",
+   "cropZoom",
+   "styles",
+   "borderWidth",
+   "borderColor"
+  ],
+  "file": "defpackage\\ti1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.SavedProjectData": {
+  "fields": [
+   "ratio",
+   "panels",
+   "background",
+   "items",
+   "template",
+   "templateId",
+   "templatePack",
+   "isEditable",
+   "patternUrl"
+  ],
+  "file": "defpackage\\vz9.java"
+ },
+ "com.appostrophe.scrl.common.domain.onboarding.OnboardingFeaturePage": {
+  "fields": [
+   "id",
+   "question",
+   "features",
+   "media"
+  ],
+  "file": "defpackage\\xu7.java"
+ },
+ "com.scrl.shared.domain.nodes.Keyframe": {
+  "fields": [
+   "duration",
+   "easing"
+  ],
+  "file": "defpackage\\z66.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiBanner": {
+  "fields": [
+   "creation_date",
+   "cta_destination",
+   "cta_link",
+   "cta_title",
+   "translated_cta_title",
+   "cta_type",
+   "exclusive_countries",
+   "hidden_for_premium_users",
+   "id",
+   "available_on_android",
+   "is_in_banner_testing",
+   "order",
+   "subtitle",
+   "translated_subtitle",
+   "thumbnail_is_video",
+   "thumbnail_url",
+   "translated_title"
+  ],
+  "file": "defpackage\\zu.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.frame.FrameViewData": {
+  "fields": [
+   "itemViewData",
+   "templateData",
+   "subViewItemDataList",
+   "styles",
+   "catalogUrl"
+  ],
+  "file": "defpackage\\aq4.java"
+ },
+ "com.scrl.shared.domain.interaction.Fragment": {
+  "fields": [
+   "nodes",
+   "assets"
+  ],
+  "file": "defpackage\\ym4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.media.image.CanvasImageItemViewData": {
+  "fields": [
+   "x",
+   "y",
+   "rotation",
+   "scale",
+   "width",
+   "height",
+   "bitmapOriginalWidth",
+   "bitmapOriginalHeight",
+   "bitmapWidth",
+   "bitmapHeight",
+   "imageUri",
+   "preCutoutImageUri",
+   "autoRemoveBackground",
+   "cropPanX",
+   "cropPanY",
+   "cropZoom",
+   "isSticker",
+   "stickerCatalogUrl",
+   "stickerColorMode",
+   "flipX",
+   "flipY",
+   "styles",
+   "isLocked",
+   "isWatermark",
+   "aspectRatioLocked",
+   "borderWidth",
+   "borderColor"
+  ],
+  "file": "defpackage\\ce1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.CanvasStyle.Border": {
+  "fields": [
+   "width",
+   "paint",
+   "lineStyle",
+   "position",
+   "dashGap"
+  ],
+  "file": "defpackage\\eg1.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiCategories.Category": {
+  "fields": [
+   "available_on_android",
+   "can_use_video",
+   "creation_date",
+   "exclusive_countries",
+   "id",
+   "order",
+   "pack_id",
+   "pack_name",
+   "shuffle_template_order",
+   "tier",
+   "translated_title"
+  ],
+  "file": "defpackage\\hv.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateInfo": {
+  "fields": [
+   "caption",
+   "id",
+   "introduced",
+   "isEditable",
+   "numberOfItems",
+   "numberOfPanels",
+   "pack",
+   "size",
+   "thumbnails",
+   "tier",
+   "alternativeImageSets"
+  ],
+  "file": "defpackage\\mz.java"
+ },
+ "com.appostrophe.scrl.repo.shape.model.api.ApiShape": {
+  "fields": [
+   "id",
+   "svg",
+   "is_available",
+   "category_ids",
+   "created_at",
+   "updated_at",
+   "order"
+  ],
+  "file": "defpackage\\oy.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.gridslot.GridSlot": {
+  "fields": [
+   "background_color",
+   "column_ids",
+   "corners",
+   "row_ids",
+   "slot_id",
+   "width_percent",
+   "height_percent"
+  ],
+  "file": "defpackage\\qy4.java"
+ },
+ "com.scrl.shared.domain.nodes.Mask": {
+  "fields": [
+   "asset",
+   "rect",
+   "inverted",
+   "flipX",
+   "flipY",
+   "opacity"
+  ],
+  "file": "defpackage\\qy6.java"
+ },
+ "com.scrl.shared.image.ShaderReflectionModel": {
+  "fields": [
+   "parameters",
+   "entryPoints",
+   "bindlessSpaceIndex"
+  ],
+  "file": "defpackage\\tfa.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.gridslot.GridSlotViewData": {
+  "fields": [
+   "widthFactor",
+   "heightFactor",
+   "itemViewData",
+   "gridSlot",
+   "canvasView"
+  ],
+  "file": "defpackage\\wy4.java"
+ },
+ "com.scrl.shared.domain.Canvas": {
+  "fields": [
+   "root",
+   "nodes",
+   "background"
+  ],
+  "file": "defpackage\\yb1.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateBoundingViewData": {
+  "fields": [
+   "canvasItemData",
+   "itemData",
+   "imageView",
+   "videoView"
+  ],
+  "file": "defpackage\\zlb.java"
+ },
+ "com.appostrophe.scrl.repo.frame.model.api.ApiTemplateData": {
+  "fields": [
+   "template",
+   "numberOfPanels",
+   "size",
+   "items"
+  ],
+  "file": "defpackage\\hz.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTextBackgroundSettings": {
+  "fields": [
+   "isEnabled",
+   "mode",
+   "cornerRadius",
+   "padding",
+   "shadowSettings"
+  ],
+  "file": "defpackage\\l00.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.SharedTemplateResponse": {
+  "fields": [
+   "link",
+   "media_urls",
+   "share_link_id",
+   "source_json",
+   "success",
+   "template"
+  ],
+  "file": "defpackage\\sma.java"
+ },
+ "com.scrl.shared.font.api.FontListResponse": {
+  "fields": [
+   "success",
+   "font_families"
+  ],
+  "file": "defpackage\\wh4.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.view.text.TextBackgroundSettings": {
+  "fields": [
+   "isEnabled",
+   "mode",
+   "cornerRadius",
+   "padding",
+   "shadowSettings"
+  ],
+  "file": "defpackage\\nub.java"
+ },
+ "com.scrl.shared.font.api.FontFamilyResponse": {
+  "fields": [
+   "success",
+   "font_family"
+  ],
+  "file": "defpackage\\mh4.java"
+ },
+ "com.scrl.shared.font.api.ApiFontVariant": {
+  "fields": [
+   "id",
+   "file_url",
+   "weight",
+   "is_italic"
+  ],
+  "file": "defpackage\\qw.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiFormattingJson": {
+  "fields": [
+   "alignment",
+   "font",
+   "foregroundColor",
+   "lineHeight",
+   "pointSize",
+   "letterSpacing",
+   "range",
+   "strikeThrough",
+   "shadow"
+  ],
+  "file": "defpackage\\ww.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiLinePropertiesData": {
+  "fields": [
+   "lineStyle",
+   "background",
+   "startPoint",
+   "endPoint",
+   "startCap",
+   "endCap",
+   "roundEnds",
+   "flipAxes",
+   "thickness",
+   "dashLength",
+   "gap"
+  ],
+  "file": "defpackage\\lx.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.LinePropertiesData": {
+  "fields": [
+   "lineStyle",
+   "background",
+   "startPoint",
+   "endPoint",
+   "startCap",
+   "endCap",
+   "roundEnds",
+   "flipAxes",
+   "thickness",
+   "dashLength",
+   "gap"
+  ],
+  "file": "defpackage\\mi6.java"
+ },
+ "com.scrl.shared.font.api.ApiFontFamily": {
+  "fields": [
+   "family_name",
+   "display_name",
+   "thumbnail_image_url",
+   "is_premium",
+   "is_available",
+   "is_deleted",
+   "is_new_banner",
+   "categories",
+   "default_variant_id",
+   "variants"
+  ],
+  "file": "defpackage\\nw.java"
+ },
+ "com.scrl.shared.domain.nodes.TextFragment": {
+  "fields": [
+   "font",
+   "size",
+   "letterSpacing",
+   "strikethrough",
+   "outline"
+  ],
+  "file": "defpackage\\nzb.java"
+ },
+ "com.scrl.shared.font.api.NetworkFontFamily": {
+  "fields": [
+   "family_name",
+   "display_name",
+   "thumbnail_image_url",
+   "is_premium",
+   "is_available",
+   "is_deleted",
+   "is_new_banner",
+   "categories",
+   "default_font_face_name",
+   "font_face_names",
+   "font_file_urls"
+  ],
+  "file": "defpackage\\wl7.java"
+ },
+ "com.appostrophe.scrl.common.domain.editor.project.TemplateData": {
+  "fields": [
+   "template",
+   "numberOfPanels",
+   "size",
+   "items",
+   "isEditable",
+   "pattern"
+  ],
+  "file": "defpackage\\zmb.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiGeometryPropertiesData": {
+  "fields": [
+   "shapeType",
+   "edges",
+   "innerRadiusRatio",
+   "cornerRadiusModel",
+   "svg",
+   "rotation",
+   "background",
+   "shapeBackendId",
+   "flipAxes",
+   "borderSettings"
+  ],
+  "file": "defpackage\\fx.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateData": {
+  "fields": [
+   "template",
+   "numberOfPanels",
+   "size",
+   "items",
+   "isEditable",
+   "pattern"
+  ],
+  "file": "defpackage\\gz.java"
+ },
+ "com.appostrophe.scrl.repo.template.api.model.ApiTemplateItem": {
+  "fields": [
+   "id",
+   "tier",
+   "styles",
+   "categories",
+   "creation_date",
+   "last_update_date",
+   "creator_image",
+   "creator_link",
+   "creator_name",
+   "share_link",
+   "template_id",
+   "template",
+   "source_json",
+   "recap_preview_image_order",
+   "is_in_template_testing",
+   "available_on_android",
+   "media_urls",
+   "can_use_video",
+   "minimum_android_app_version"
+  ],
+  "file": "defpackage\\sz.java"
+ }
+}

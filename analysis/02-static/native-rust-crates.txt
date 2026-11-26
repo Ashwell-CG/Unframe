@@ -1,0 +1,25 @@
+== libaire.so (0)
+== libaire_filters.so (109)
+== libcoder.so (318)
+addr2line-0.27.1
+anyhow-1.0.104
+cesu8-1.1.0
+colorutils-rs-0.7.5
+core_affinity-0.8.3
+crossbeam-deque-0.8.6
+crossbeam-epoch-0.9.18
+fast_morphology-0.3.1
+fast_transpose-0.2.5
+gainforge-0.5.1
+gimli-0.34.0
+hashbrown-0.17.1
+histogram_equalization-0.2.4
+hpvca-0.2.3
+hpvcd-0.3.4
+jni-0.21.1
+jni-0.22.4
+libc-0.2.174
+novtb-0.1.6
+num-integer-0.1.46
+palette-transfer-0.2.0
+pic-scale-0.6.6
