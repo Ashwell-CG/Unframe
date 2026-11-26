@@ -17017,3 +17017,1273 @@
 11-26 16:34:52.509 W/Codec2Client( 5246): query -- param skipped: index = 1610614798.
 11-26 16:34:52.510 I/DisplayDeviceRepository(  530): Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827259835644672", 1080 x 2400, modeId 1, renderFrameRate 60.000004, defaultModeId 1, supportedModes [{id=1, width=1080, height=2400, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 1000000, presDeadline 16666666, cutout DisplayCutout{insets=Rect(0, 136 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(480, 0 - 625, 136), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=47, center=Point(47, 47)}, RoundedCorner{position=TopRight, radius=47, center=Point(1033, 47)}, RoundedCorner{position=BottomRight, radius=48, center=Point(1032, 2352)}, RoundedCorner{position=BottomLeft, radius=48, center=Point(48, 2352)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
 11-26 16:34:52.516 D/DisplayManagerService(  530): Ignore redundant display event 0/2 to 10156/1917
+11-26 16:34:52.804 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] Ignoring stale input buffer done callback: last flush index = 1286, frameIndex = 1286
+11-26 16:34:52.814 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:34:52.850 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:34:52.850 D/audioserver(  413): -129
+11-26 16:34:52.852 I/DisplayDeviceRepository(  530): Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827259835644672", 1080 x 2400, modeId 1, renderFrameRate 30.000002, defaultModeId 1, supportedModes [{id=1, width=1080, height=2400, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 1000000, presDeadline 16666666, cutout DisplayCutout{insets=Rect(0, 136 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(480, 0 - 625, 136), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride {uid=10190 frameRateHz=30.000002} , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=47, center=Point(47, 47)}, RoundedCorner{position=TopRight, radius=47, center=Point(1033, 47)}, RoundedCorner{position=BottomRight, radius=48, center=Point(1032, 2352)}, RoundedCorner{position=BottomLeft, radius=48, center=Point(48, 2352)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+11-26 16:34:52.857 I/DisplayDeviceRepository(  530): Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827259835644672", 1080 x 2400, modeId 1, renderFrameRate 30.000002, defaultModeId 1, supportedModes [{id=1, width=1080, height=2400, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 1000000, presDeadline 16666666, cutout DisplayCutout{insets=Rect(0, 136 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(480, 0 - 625, 136), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride {uid=10190 frameRateHz=30.000002} , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=47, center=Point(47, 47)}, RoundedCorner{position=TopRight, radius=47, center=Point(1033, 47)}, RoundedCorner{position=BottomRight, radius=48, center=Point(1032, 2352)}, RoundedCorner{position=BottomLeft, radius=48, center=Point(48, 2352)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+11-26 16:34:52.858 D/DisplayManagerService(  530): Ignore redundant display event 0/2 to 10156/1917
+11-26 16:34:53.483 D/EGL_emulation( 5246): app_time_stats: avg=45.88ms min=3.87ms max=165.76ms count=17
+11-26 16:34:55.133 D/StatusBarIconController(  875): ignoring old pipeline callback because the new wifi icon is enabled
+11-26 16:34:55.496 D/android.hardware.audio@7.1-impl.ranchu(  361): threadLoop: entering standby, frames: 1411136
+11-26 16:34:55.864 D/BufferPoolAccessor2.0( 5246): bufferpool2 0x7bf171bf70c8 : 5(31457280 size) total buffers - 4(25165824 size) used buffers - 1397/1408 (recycle/alloc) - 17/1401 (fetch/transfer)
+11-26 16:34:56.655 D/StatusBarIconController(  875): ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-26 16:34:56.766 D/AndroidRuntime( 7141): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 16:34:56.777 I/AndroidRuntime( 7141): Using default boot image
+11-26 16:34:56.777 I/AndroidRuntime( 7141): Leaving lock profiling enabled
+11-26 16:34:56.784 I/app_process( 7141): Using CollectorTypeCC GC.
+11-26 16:34:56.985 D/nativeloader( 7141): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-26 16:34:57.024 D/app_process( 7141): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-26 16:34:57.024 D/app_process( 7141): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-26 16:34:57.055 W/app_process( 7141): Unexpected CPU variant for x86: x86_64.
+11-26 16:34:57.055 W/app_process( 7141): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-26 16:34:57.074 W/app_process( 7141): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-26 16:34:57.080 W/app_process( 7141): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-26 16:34:57.218 W/libc    ( 7141): Access denied finding property "ro.product.name_for_attestation"
+11-26 16:34:57.218 W/libc    ( 7141): Access denied finding property "ro.product.brand_for_attestation"
+11-26 16:34:57.218 W/libc    ( 7141): Access denied finding property "ro.product.model_for_attestation"
+11-26 16:34:57.220 D/AndroidRuntime( 7141): Calling main entry com.android.commands.uiautomator.Launcher
+11-26 16:34:57.230 D/UiAutomationConnection( 7141): Created on user UserHandle{0}
+11-26 16:34:57.230 I/UiAutomation( 7141): Initialized for user 0 on display 0
+11-26 16:34:57.230 W/UiAutomation( 7141): Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-26 16:34:57.156 W/main    ( 7141): type=1400 audit(0.0:105): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:34:57.216 W/main    ( 7141): type=1400 audit(0.0:106): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:34:57.248 D/AccessibilityManagerService(  530): changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-26 16:34:57.252 I/UiAutomationManager(  530): Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-26 16:34:57.216 W/main    ( 7141): type=1400 audit(0.0:107): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:34:57.265 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:34:57.266 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:34:57.268 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:57.269 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:57.269 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:57.270 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:57.272 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:57.272 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:57.272 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:57.275 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:57.279 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:34:57.281 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:34:57.298 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:34:57.312 D/ActivityManager(  530): freezing 3146 com.google.android.dialer
+11-26 16:34:57.338 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:34:57.340 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:57.340 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:57.340 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:57.340 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:57.347 D/BatterySaverPolicy(  530): accessibility changed to true, updating policy.
+11-26 16:34:57.366 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:57.366 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:57.366 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:57.367 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:57.368 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:34:57.369 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:34:57.383 I/A       ( 1838): NGA disabled since it's running Panthera and at least one a11y feature is on.
+11-26 16:34:57.385 I/A       ( 1838): Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+11-26 16:34:57.390 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:34:57.390 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:34:57.396 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:34:57.396 I/A       ( 1770): [Memory] eligibility: StashEligibility{4}
+11-26 16:34:57.418 I/A       ( 1770): Unsubscribed to apa or classic variant change.
+11-26 16:34:58.144 D/StatusBarIconController(  875): ignoring old pipeline callback because the new wifi icon is enabled
+11-26 16:34:58.423 W/AccessibilityNodeInfoDumper( 7141): Fetch time: 46ms
+11-26 16:34:58.427 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:34:58.427 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:34:58.429 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:58.430 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:58.430 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:58.430 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:58.432 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:34:58.432 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:34:58.432 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:34:58.432 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:34:58.433 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:34:58.434 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:34:58.437 D/AccessibilityManagerService(  530): restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-26 16:34:58.441 D/AndroidRuntime( 7141): Shutting down VM
+11-26 16:34:58.453 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:34:58.457 I/A       ( 1838): NGA enabled in interactor.
+11-26 16:34:58.458 I/A       ( 1838): Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+11-26 16:34:58.468 D/BatterySaverPolicy(  530): accessibility changed to false, updating policy.
+11-26 16:34:58.471 I/A       ( 1770): Initializing all components
+11-26 16:34:58.471 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:34:58.471 I/A       ( 1770): onIsEnabledChanged, isEnabled: false
+11-26 16:34:58.471 I/A       ( 1770): [Memory] eligibility: StashEligibility{6}
+11-26 16:34:58.471 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 I/A       ( 1770): onOpaVisibilityChanged: false
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.472 I/A       ( 1770): Setting session to type: NO_SESSION
+11-26 16:34:58.472 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.475 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.490 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.493 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.495 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.495 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.496 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.499 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.503 I/A       ( 1770): Initialize
+11-26 16:34:58.507 I/A       ( 1770): setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+11-26 16:34:58.507 I/A       ( 1770): State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+11-26 16:34:58.508 I/A       ( 1770): Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+11-26 16:34:58.517 I/A       ( 1770): onActiveStateChangeEvent: IDLE => IDLE
+11-26 16:34:58.517 I/A       ( 1770): #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+11-26 16:34:58.520 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.520 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.521 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.521 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.521 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.521 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:34:58.522 I/A       ( 1770): onDisabled. Registered: false
+11-26 16:34:58.523 I/A       ( 1770): on opa visibility changed false
+11-26 16:34:58.525 I/A       ( 1770): stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+11-26 16:34:58.526 I/A       ( 1770): on opa visibility changed false
+11-26 16:34:58.536 I/NgaEntryPointEventSendr( 1770): setupConnection
+11-26 16:34:58.543 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:34:58.548 I/A       ( 1838): Creating pss binder().
+11-26 16:34:58.550 I/NgaEntryPointEventSendr( 1770): State changed: Disconnected => Connecting
+11-26 16:34:58.551 I/NgaEntryPointEventSendr( 1770): onServiceConnected
+11-26 16:34:58.551 I/A       ( 1770): Successfully initialized all components
+11-26 16:34:58.552 I/A       ( 1838): Calling beginBinderSession().
+11-26 16:34:58.553 I/A       ( 1838): beginBinderSession(): calling binder
+11-26 16:34:58.560 I/NgaEntryPointEventSendr( 1770): State changed: Connecting => Ready
+11-26 16:34:58.592 V/ClearcutMetricXmitter( 1770): Transmission is done.
+11-26 16:34:58.600 W/ActivityManager(  530): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+11-26 16:34:58.647 W/A       ( 1838): UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+11-26 16:34:58.670 I/PBSessionCacheImpl( 1838): Deleted sessionId[8085405178246051] from persistence.
+11-26 16:34:58.671 I/NgaEntryPointEventSendr( 1770): State changed: Ready => Disconnected (onOpaDisconnected)
+11-26 16:34:58.687 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:34:58.687 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:34:58.687 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:34:58.690 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:34:58.690 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:00.043 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:00.043 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:00.043 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:00.043 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:00.044 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:00.073 D/EGL_emulation(  875): app_time_stats: avg=60030.34ms min=60030.34ms max=60030.34ms count=1
+11-26 16:35:00.073 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:01.007 D/BufferPoolAccessor2.0( 5246): bufferpool2 0x7bf171bf70c8 : 5(31457280 size) total buffers - 5(31457280 size) used buffers - 1549/1560 (recycle/alloc) - 17/1552 (fetch/transfer)
+11-26 16:35:02.679 D/BoundBrokerSvc( 6593): onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:03.137 D/ActivityManager(  530): freezing 3173 com.google.android.gms.unstable
+11-26 16:35:03.180 I/.gms.persistent( 6521): Background young concurrent copying GC freed 149394(9231KB) AllocSpace objects, 0(0B) LOS objects, 37% free, 15MB/24MB, paused 18.696ms,23us total 44.007ms
+11-26 16:35:06.114 D/BufferPoolAccessor2.0( 5246): bufferpool2 0x7bf171bf70c8 : 5(31457280 size) total buffers - 5(31457280 size) used buffers - 1705/1716 (recycle/alloc) - 17/1708 (fetch/transfer)
+11-26 16:35:06.176 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:06.176 D/audioserver(  413): -129
+11-26 16:35:06.226 D/EGL_emulation( 5246): app_time_stats: avg=12743.04ms min=12743.04ms max=12743.04ms count=1
+11-26 16:35:06.299 D/TrafficStats( 5246): tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:06.355 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:06.360 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:06.360 D/audioserver(  413): -129
+11-26 16:35:06.503 D/ActivityManager(  530): sync unfroze 5760 com.google.android.adservices.api for 6
+11-26 16:35:06.519 E/adservices( 5760): Measurement API is disabled
+11-26 16:35:06.520 E/adservices( 5760): Measurement API is disabled
+11-26 16:35:06.578 D/BoundBrokerSvc( 6593): onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:06.578 D/BoundBrokerSvc( 6593): Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:06.621 D/CompatibilityChangeReporter(  530): Compat change id reported: 265195908; UID 10131; state: ENABLED
+11-26 16:35:06.657 E/adservices( 5246): onNullBinding android.adservices.MEASUREMENT_SERVICE
+11-26 16:35:06.662 E/adservices( 5246): Failed binding to measurement service: java.lang.IllegalStateException: Service is not available.
+11-26 16:35:06.665 D/class pw4( 5246): OUTCOME_RECEIVER_TRIGGER_FAILURE
+11-26 16:35:06.668 D/StatusBarIconController(  875): ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-26 16:35:06.729 I/android.vending( 2857): CollectorTransition concurrent copying GC freed 72545(3759KB) AllocSpace objects, 9(420KB) LOS objects, 49% free, 10MB/21MB, paused 182us,35us total 112.547ms
+11-26 16:35:06.759 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.763 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.767 W/Finsky  ( 2857): [171] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.768 I/Finsky  ( 2857): [171] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.771 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.794 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.802 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.803 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.807 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.807 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.817 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.824 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.855 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.864 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.876 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.878 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.897 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.899 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:06.986 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:06.988 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.077 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.077 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.130 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.130 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.138 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.139 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.157 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.159 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.164 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.164 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.171 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.173 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.173 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.177 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.178 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.198 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.220 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.221 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.222 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.241 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.244 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.252 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.267 I/.gms.persistent( 6521): Compiler allocated 4914KB to compile void bwhy.D(java.util.Set, java.util.List, dmtw, java.lang.String, boolean, dzew, bwhx, java.util.LinkedHashMap, dhlq, boolean, edam)
+11-26 16:35:07.295 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.296 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.298 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.299 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.301 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.305 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.320 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.321 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.326 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.339 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.346 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.363 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.364 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.367 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.367 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.368 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.370 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.372 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.376 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:07.385 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.398 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.403 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.404 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.406 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.425 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.426 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.427 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.442 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.467 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.469 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.470 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.474 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.490 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.530 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.532 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.548 E/bwfc    ( 6521): Phenotype API error. Event # edax@b6e88d70, EventCode: 5 [CONTEXT service_id=51 ]
+11-26 16:35:07.548 E/bwfc    ( 6521): bwdx: 29500: Empty (package not registered?) or malformed snapshot token for null: 
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.548 E/bwfc    ( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:07.568 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.583 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.588 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.588 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.590 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.591 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.594 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.617 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.625 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.626 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.653 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.654 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.661 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.663 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.672 W/AsyncOperation( 6521): operation=CommitToConfigurationOperationCall, opStatusCode=29500 [CONTEXT service_id=51 ]
+11-26 16:35:07.672 W/AsyncOperation( 6521): OperationException[Status{statusCode=Empty (package not registered?) or malformed snapshot token for null: , resolution=null}]
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.672 W/AsyncOperation( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:07.702 W/FlagStore( 6521): Failed to commit to updated flags for com.google.android.gms.tflite
+11-26 16:35:07.702 W/FlagStore( 6521): m204.xr: 29500: 29500: Empty (package not registered?) or malformed snapshot token for null: 
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.xt.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:13)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.asy.f(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:3)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ata.run(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:130)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.aug.execute(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:1)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ati.i(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:1)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ati.n(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:99)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ati.d(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:14)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.wb.d(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:1)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.wa.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:35)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.qh.run(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:10)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.aug.execute(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:1)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.qi.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:12)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.qv.b(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:34)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.qx.c(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:25)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ii.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:15)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.pe.y(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:268)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ar.onTransact(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:21)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at android.os.Binder.transact(Binder.java:1183)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at gzb.em(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at bwem.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at bwff.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:07.702 W/FlagStore( 6521): Caused by: m204.fk: 29500: Empty (package not registered?) or malformed snapshot token for null: 
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.in.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:13)
+11-26 16:35:07.702 W/FlagStore( 6521): 	at m204.ii.a(:com.google.android.gms.policy_tflite_dynamite_dynamite@264010416@264010405032.998614263.998614263:11)
+11-26 16:35:07.702 W/FlagStore( 6521): 	... 15 more
+11-26 16:35:07.706 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.723 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.728 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.757 W/ppostrophe.scrl( 5246): Suspending all threads took: 30.632ms
+11-26 16:35:07.763 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.766 I/.gms.persistent( 6521): Compiler allocated 5858KB to compile void bwhy.D(java.util.Set, java.util.List, dmtw, java.lang.String, boolean, dzew, bwhx, java.util.LinkedHashMap, dhlq, boolean, edam)
+11-26 16:35:07.786 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.789 W/BillingClient( 5246): Client is already in the process of connecting to billing service.
+11-26 16:35:07.790 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.796 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.808 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.865 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.867 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.887 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.908 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.912 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.913 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.915 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.922 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.926 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.926 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.927 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.934 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.952 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.955 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:07.989 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:07.999 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:08.002 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:08.014 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:08.069 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:08.072 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:08.083 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:08.111 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:08.137 W/BillingClient( 5246): In-app billing API version 3 is not supported on this device.
+11-26 16:35:08.166 E/[Purchases] - ERROR( 5246): 🤖‼️ PurchasesError(code=PurchaseNotAllowedError, underlyingErrorMessage=Billing is not available in this device. DebugMessage: Billing service unavailable on device.. ErrorCode: BILLING_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The device or user is not allowed to make the purchase.')
+11-26 16:35:08.166 E/[Purchases] - ERROR( 5246): 🤖‼️ PurchasesError(code=PurchaseNotAllowedError, underlyingErrorMessage=Billing is not available in this device. DebugMessage: Billing service unavailable on device.. ErrorCode: BILLING_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The device or user is not allowed to make the purchase.')
+11-26 16:35:08.167 E/[Purchases] - ERROR( 5246): 🤖‼️ Error fetching offerings - PurchasesError(code=PurchaseNotAllowedError, underlyingErrorMessage=Billing is not available in this device. DebugMessage: Billing service unavailable on device.. ErrorCode: BILLING_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The device or user is not allowed to make the purchase.')
+11-26 16:35:08.340 D/TrafficStats( 6521): tagSocket(202) with statsTag=0x1203, statsUid=10128
+11-26 16:35:08.436 I/ppostrophe.scrl( 5246): Background concurrent copying GC freed 233510(11MB) AllocSpace objects, 101(4004KB) LOS objects, 38% free, 37MB/61MB, paused 91us,31.254ms total 2.080s
+11-26 16:35:08.846 I/Choreographer( 5246): Skipped 39 frames!  The application may be doing too much work on its main thread.
+11-26 16:35:09.239 D/android.hardware.audio@7.1-impl.ranchu(  361): threadLoop: entering standby, frames: 1534080
+11-26 16:35:09.377 D/EGL_emulation( 5246): app_time_stats: avg=150.97ms min=2.82ms max=2240.77ms count=18
+11-26 16:35:09.397 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.416 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.445 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.445 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.448 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.448 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.451 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.452 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.453 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.454 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.456 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.456 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.457 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.457 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.459 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.460 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.477 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.477 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.488 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.488 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.504 I/DisplayDeviceRepository(  530): Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827259835644672", 1080 x 2400, modeId 1, renderFrameRate 60.000004, defaultModeId 1, supportedModes [{id=1, width=1080, height=2400, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 1000000, presDeadline 16666666, cutout DisplayCutout{insets=Rect(0, 136 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(480, 0 - 625, 136), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=47, center=Point(47, 47)}, RoundedCorner{position=TopRight, radius=47, center=Point(1033, 47)}, RoundedCorner{position=BottomRight, radius=48, center=Point(1032, 2352)}, RoundedCorner{position=BottomLeft, radius=48, center=Point(48, 2352)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+11-26 16:35:09.507 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.508 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.520 I/DisplayDeviceRepository(  530): Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827259835644672", 1080 x 2400, modeId 1, renderFrameRate 60.000004, defaultModeId 1, supportedModes [{id=1, width=1080, height=2400, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 1000000, presDeadline 16666666, cutout DisplayCutout{insets=Rect(0, 136 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(480, 0 - 625, 136), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=47, center=Point(47, 47)}, RoundedCorner{position=TopRight, radius=47, center=Point(1033, 47)}, RoundedCorner{position=BottomRight, radius=48, center=Point(1032, 2352)}, RoundedCorner{position=BottomLeft, radius=48, center=Point(48, 2352)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+11-26 16:35:09.530 D/DisplayManagerService(  530): Ignore redundant display event 0/2 to 10156/1917
+11-26 16:35:09.595 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.597 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.606 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.608 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.612 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.620 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.624 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.627 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.629 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.630 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.632 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.635 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.637 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.644 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.647 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.649 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.653 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.654 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.658 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.661 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.664 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.665 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.669 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.670 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.672 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.674 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.675 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.676 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.678 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.679 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.682 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.683 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.685 W/Finsky  ( 2857): [199] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.686 I/Finsky  ( 2857): [199] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.688 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.690 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.694 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.695 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.699 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.702 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.704 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.705 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.706 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.707 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.708 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.709 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.709 E/EGL_emulation( 5246): eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+11-26 16:35:09.709 E/EGL_emulation( 5246): tid 7194: eglQueryContext(2146): error 0x3004 (EGL_BAD_ATTRIBUTE)
+11-26 16:35:09.710 D/SurfaceUtils( 5246): connecting to surface 0x7bf251c00d80, reason connectToSurface
+11-26 16:35:09.710 I/MediaCodec( 5246): [c2.goldfish.h264.decoder] setting surface generation to 5371906
+11-26 16:35:09.710 D/SurfaceUtils( 5246): disconnecting from surface 0x7bf251c00d80, reason connectToSurface(reconnect)
+11-26 16:35:09.710 D/SurfaceUtils( 5246): connecting to surface 0x7bf251c00d80, reason connectToSurface(reconnect)
+11-26 16:35:09.711 D/Codec2-OutputBufferQueue( 5246): remote graphic buffer migration 12/12
+11-26 16:35:09.713 D/Codec2Client( 5246): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+11-26 16:35:09.713 D/Codec2Client( 5246): setOutputSurface -- generation=5371906 consumer usage=0x900
+11-26 16:35:09.734 W/Codec2-OutputBufferQueue( 5246): receiving stale buffer: generation 5371906 , diff 1 : slot 7
+11-26 16:35:09.737 D/C2BqBuffer(  368): local generation change 5371906 , bqId: 22531398434818 migrated buffers # 0
+11-26 16:35:09.738 D/Codec2Client( 5246): Surface configure completed
+11-26 16:35:09.738 D/SurfaceUtils( 5246): disconnecting from surface 0x7bf251bedaf0, reason disconnectFromSurface
+11-26 16:35:09.739 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.739 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.740 I/OpenGLRenderer( 5246): Davey! duration=759ms; Flags=0, FrameTimelineVsyncId=23709, IntendedVsync=376960081721, Vsync=377360081705, InputEventId=0, HandleInputStart=377378012349, AnimationStart=377378013522, PerformTraversalsStart=377383066254, DrawStart=377384714767, FrameDeadline=377426748369, FrameInterval=377374120055, FrameStartTime=16666666, SyncQueued=377384798141, SyncStart=377392682760, IssueDrawCommandsStart=377392741830, SwapBuffers=377708628969, FrameCompleted=377727478071, DequeueBufferDuration=4075, QueueBufferDuration=569767, GpuCompleted=377727478071, SwapBuffersCompleted=377711317303, DisplayPresentTime=0, CommandSubmissionCompleted=377708628969, 
+11-26 16:35:09.740 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.741 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.742 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.743 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.746 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.748 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.749 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.751 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.753 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.754 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.764 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.766 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.789 I/ExoPlayerImpl( 5246): Release a77bd6d [AndroidXMedia3/1.11.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.exoplayer, media3.decoder, media3.ui.compose, media3.datasource, media3.extractor]
+11-26 16:35:09.793 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.794 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.809 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.810 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.822 D/MediaCodec( 5246): keep callback message for reclaim
+11-26 16:35:09.822 I/CCodecConfig( 5246): query failed after returning 12 values (BAD_INDEX)
+11-26 16:35:09.824 W/SimpleC2Component(  368): unknown frame index: 1804
+11-26 16:35:09.825 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.827 W/Codec2Client( 5246): query -- param skipped: index = 1342179345.
+11-26 16:35:09.827 W/Codec2Client( 5246): query -- param skipped: index = 2415921170.
+11-26 16:35:09.827 W/Codec2Client( 5246): query -- param skipped: index = 1610614798.
+11-26 16:35:09.840 D/SurfaceUtils( 5246): connecting to surface 0x7bf251bf4120, reason connectToSurface
+11-26 16:35:09.840 D/SimpleC2Component(  368): work form old generation: was 6 now 5
+11-26 16:35:09.840 I/MediaCodec( 5246): [c2.goldfish.h264.decoder] setting surface generation to 5371907
+11-26 16:35:09.840 D/SurfaceUtils( 5246): disconnecting from surface 0x7bf251bf4120, reason connectToSurface(reconnect)
+11-26 16:35:09.840 D/SurfaceUtils( 5246): connecting to surface 0x7bf251bf4120, reason connectToSurface(reconnect)
+11-26 16:35:09.840 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] Ignoring stale input buffer done callback: last flush index = 1806, frameIndex = 1805
+11-26 16:35:09.841 D/Codec2-OutputBufferQueue( 5246): remote graphic buffer migration 0/0
+11-26 16:35:09.842 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] flushed work; ignored.
+11-26 16:35:09.842 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] Discard frames from previous generation.
+11-26 16:35:09.842 D/Codec2Client( 5246): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+11-26 16:35:09.843 D/Codec2Client( 5246): setOutputSurface -- generation=5371907 consumer usage=0x900
+11-26 16:35:09.847 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.861 D/C2BqBuffer(  368): local generation change 5371907 , bqId: 22531398434819 migrated buffers # 0
+11-26 16:35:09.861 D/Codec2Client( 5246): Surface configure completed
+11-26 16:35:09.861 D/SurfaceUtils( 5246): disconnecting from surface 0x7bf251c00d80, reason disconnectFromSurface
+11-26 16:35:09.864 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] MediaCodec discarded an unknown buffer
+11-26 16:35:09.865 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] MediaCodec discarded an unknown buffer
+11-26 16:35:09.865 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] MediaCodec discarded an unknown buffer
+11-26 16:35:09.865 D/CCodecBufferChannel( 5246): [c2.goldfish.h264.decoder#734] MediaCodec discarded an unknown buffer
+11-26 16:35:09.865 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.865 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:09.955 D/C2BqBuffer(  368): configuring null producer: igbp_information(0)
+11-26 16:35:09.956 D/SurfaceUtils( 5246): disconnecting from surface 0x7bf251bf4120, reason disconnectFromSurface
+11-26 16:35:09.957 I/hw-BpHwBinder( 5246): onLastStrongRef automatically unlinking death recipients
+11-26 16:35:09.957 I/hw-BpHwBinder(  368): onLastStrongRef automatically unlinking death recipients
+11-26 16:35:09.964 I/GoldfishComponentStore(  368): in ~ComponentModule
+11-26 16:35:09.964 I/GoldfishComponentStore(  368): unloading dll
+11-26 16:35:09.967 D/MediaCodec( 5246): flushMediametrics
+11-26 16:35:09.981 D/MediaCodec( 5246): flushMediametrics
+11-26 16:35:09.981 W/MediaCodec( 5246): no metrics handle found
+11-26 16:35:09.986 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:09.995 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:10.012 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:10.013 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:10.023 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:10.026 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:10.029 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:10.031 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:10.058 W/Finsky  ( 2857): [38] kkv.a(21): com.appostrophe.scrl: No account found.
+11-26 16:35:10.061 I/Finsky  ( 2857): [38] kkv.a(67): Billing preferred account via installer for com.appostrophe.scrl: [dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs]
+11-26 16:35:10.061 W/BillingClient( 5246): In-app billing API version 3 is not supported on this device.
+11-26 16:35:10.186 E/[Purchases] - ERROR( 5246): 🤖‼️ PurchasesError(code=PurchaseNotAllowedError, underlyingErrorMessage=Billing is not available in this device. DebugMessage: Billing service unavailable on device.. ErrorCode: BILLING_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The device or user is not allowed to make the purchase.')
+11-26 16:35:10.204 E/[Purchases] - ERROR( 5246): 🤖‼️ Error fetching offerings - PurchasesError(code=PurchaseNotAllowedError, underlyingErrorMessage=Billing is not available in this device. DebugMessage: Billing service unavailable on device.. ErrorCode: BILLING_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The device or user is not allowed to make the purchase.')
+11-26 16:35:10.215 I/.gms.persistent( 6521): Background concurrent copying GC freed 278499(12MB) AllocSpace objects, 10(608KB) LOS objects, 49% free, 12MB/25MB, paused 290us,22us total 136.936ms
+11-26 16:35:10.233 E/adservices( 5760): Measurement API is disabled
+11-26 16:35:10.233 E/adservices( 5760): Measurement API is disabled
+11-26 16:35:10.235 E/adservices( 5246): onNullBinding android.adservices.MEASUREMENT_SERVICE
+11-26 16:35:10.246 E/adservices( 5246): Failed binding to measurement service: java.lang.IllegalStateException: Service is not available.
+11-26 16:35:10.248 D/class pw4( 5246): OUTCOME_RECEIVER_TRIGGER_FAILURE
+11-26 16:35:11.958 D/TrafficStats( 5246): tagSocket(201) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:12.672 D/AndroidRuntime( 7199): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 16:35:12.680 I/AndroidRuntime( 7199): Using default boot image
+11-26 16:35:12.680 I/AndroidRuntime( 7199): Leaving lock profiling enabled
+11-26 16:35:12.684 I/app_process( 7199): Using CollectorTypeCC GC.
+11-26 16:35:12.779 D/nativeloader( 7199): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-26 16:35:12.801 D/app_process( 7199): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-26 16:35:12.801 D/app_process( 7199): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-26 16:35:12.811 W/app_process( 7199): Unexpected CPU variant for x86: x86_64.
+11-26 16:35:12.811 W/app_process( 7199): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-26 16:35:12.814 W/app_process( 7199): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-26 16:35:12.816 W/app_process( 7199): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-26 16:35:12.842 W/libc    ( 7199): Access denied finding property "ro.product.name_for_attestation"
+11-26 16:35:12.843 W/libc    ( 7199): Access denied finding property "ro.product.brand_for_attestation"
+11-26 16:35:12.843 W/libc    ( 7199): Access denied finding property "ro.product.model_for_attestation"
+11-26 16:35:12.844 D/AndroidRuntime( 7199): Calling main entry com.android.commands.uiautomator.Launcher
+11-26 16:35:12.840 W/main    ( 7199): type=1400 audit(0.0:108): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:12.840 W/main    ( 7199): type=1400 audit(0.0:109): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:12.854 D/UiAutomationConnection( 7199): Created on user UserHandle{0}
+11-26 16:35:12.854 I/UiAutomation( 7199): Initialized for user 0 on display 0
+11-26 16:35:12.854 W/UiAutomation( 7199): Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-26 16:35:12.840 W/main    ( 7199): type=1400 audit(0.0:110): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:12.858 D/AccessibilityManagerService(  530): changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-26 16:35:12.858 I/UiAutomationManager(  530): Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-26 16:35:12.869 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:12.871 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:12.872 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:12.873 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:12.874 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:12.875 D/BatterySaverPolicy(  530): accessibility changed to true, updating policy.
+11-26 16:35:12.883 I/A       ( 1838): NGA disabled since it's running Panthera and at least one a11y feature is on.
+11-26 16:35:12.886 I/A       ( 1838): Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+11-26 16:35:12.890 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:12.899 I/A       ( 1770): Unsubscribed to apa or classic variant change.
+11-26 16:35:12.902 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:35:12.904 I/A       ( 1770): [Memory] eligibility: StashEligibility{4}
+11-26 16:35:12.908 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:12.911 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:12.912 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:12.914 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:12.914 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:12.914 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:12.915 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:12.915 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:12.915 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:12.915 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:12.936 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:12.939 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:12.950 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:13.616 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:13.950 W/AccessibilityNodeInfoDumper( 7199): Fetch time: 29ms
+11-26 16:35:13.954 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:13.955 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:13.956 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:13.956 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:13.956 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:13.956 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:13.957 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:13.957 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:13.957 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:13.957 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:13.957 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:13.958 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:13.958 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:13.959 D/AccessibilityManagerService(  530): restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-26 16:35:13.963 D/AndroidRuntime( 7199): Shutting down VM
+11-26 16:35:13.972 D/BatterySaverPolicy(  530): accessibility changed to false, updating policy.
+11-26 16:35:13.973 I/A       ( 1838): NGA enabled in interactor.
+11-26 16:35:13.974 I/A       ( 1838): Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+11-26 16:35:13.976 I/A       ( 1770): Initializing all components
+11-26 16:35:13.977 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:35:13.979 I/A       ( 1770): onIsEnabledChanged, isEnabled: false
+11-26 16:35:13.979 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.979 I/A       ( 1770): [Memory] eligibility: StashEligibility{6}
+11-26 16:35:13.979 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.979 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.983 I/A       ( 1770): State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+11-26 16:35:13.984 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.984 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.984 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.985 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.986 I/A       ( 1770): Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+11-26 16:35:13.987 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.987 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.987 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.988 I/A       ( 1770): onActiveStateChangeEvent: IDLE => IDLE
+11-26 16:35:13.988 I/A       ( 1770): #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+11-26 16:35:13.989 I/A       ( 1770): onOpaVisibilityChanged: false
+11-26 16:35:13.989 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.990 I/A       ( 1770): Setting session to type: NO_SESSION
+11-26 16:35:13.991 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.991 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.991 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.991 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.994 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.994 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.994 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.995 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.995 I/A       ( 1770): setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+11-26 16:35:13.995 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.995 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.995 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.996 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.996 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.996 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:13.996 I/A       ( 1770): onDisabled. Registered: false
+11-26 16:35:14.001 I/A       ( 1770): stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+11-26 16:35:14.002 I/A       ( 1770): on opa visibility changed false
+11-26 16:35:14.008 I/A       ( 1770): Initialize
+11-26 16:35:14.009 I/NgaEntryPointEventSendr( 1770): setupConnection
+11-26 16:35:14.014 I/A       ( 1770): on opa visibility changed false
+11-26 16:35:14.019 I/NgaEntryPointEventSendr( 1770): State changed: Disconnected => Connecting
+11-26 16:35:14.022 I/A       ( 1838): Creating pss binder().
+11-26 16:35:14.040 I/A       ( 1770): Successfully initialized all components
+11-26 16:35:14.047 I/NgaEntryPointEventSendr( 1770): onServiceConnected
+11-26 16:35:14.058 I/A       ( 1838): Calling beginBinderSession().
+11-26 16:35:14.059 I/A       ( 1838): beginBinderSession(): calling binder
+11-26 16:35:14.064 I/NgaEntryPointEventSendr( 1770): State changed: Connecting => Ready
+11-26 16:35:14.089 W/ActivityManager(  530): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+11-26 16:35:14.108 I/ppostrophe.scrl( 5246): Background young concurrent copying GC freed 405904(17MB) AllocSpace objects, 10(1880KB) LOS objects, 30% free, 43MB/61MB, paused 396us,278us total 142.910ms
+11-26 16:35:14.172 W/A       ( 1838): UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+11-26 16:35:14.179 I/PBSessionCacheImpl( 1838): Deleted sessionId[8085405178246054] from persistence.
+11-26 16:35:14.179 I/NgaEntryPointEventSendr( 1770): State changed: Ready => Disconnected (onOpaDisconnected)
+11-26 16:35:14.187 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:14.187 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:14.187 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:14.189 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:14.190 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:14.975 D/BufferPoolAccessor2.0( 5246): bufferpool2 0x7bf171bf70c8 : 0(0 size) total buffers - 0(0 size) used buffers - 1811/1822 (recycle/alloc) - 17/1809 (fetch/transfer)
+11-26 16:35:14.975 D/BufferPoolAccessor2.0( 5246): evictor expired: 1, evicted: 1
+11-26 16:35:16.675 D/StatusBarIconController(  875): ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-26 16:35:19.225 D/StatusBarIconController(  875): ignoring old pipeline callback because the new wifi icon is enabled
+11-26 16:35:20.296 D/ActivityManager(  530): freezing 5760 com.google.android.adservices.api
+11-26 16:35:20.312 D/BoundBrokerSvc( 6593): onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:20.313 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:20.823 I/HeterodyneSyncScheduler( 6521): (REDACTED) Scheduling Phenotype for a %s(%d, %s) one off with window [%d, %d] in seconds
+11-26 16:35:20.869 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+11-26 16:35:20.870 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+11-26 16:35:20.873 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+11-26 16:35:20.873 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+11-26 16:35:20.874 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+11-26 16:35:20.875 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.vision [CONTEXT service_id=231 ]
+11-26 16:35:21.041 W/BpBinder( 6521): Large outgoing transaction of 322640 bytes, interface descriptor , code 4
+11-26 16:35:21.050 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+11-26 16:35:21.051 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+11-26 16:35:21.051 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+11-26 16:35:21.051 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+11-26 16:35:21.057 I/RescueParty(  530): Starting to observe: [com.google.android.ext.services, com.google.android.providers.media.module, android], updated namespace: storage_native_boot
+11-26 16:35:21.059 I/PackageWatchdog(  530): Syncing state, reason: observing new packages
+11-26 16:35:21.061 D/PackageWatchdog(  530): rescue-party-observer added the following packages to monitor [com.google.android.ext.services, com.google.android.providers.media.module, android]
+11-26 16:35:21.063 I/PackageWatchdog(  530): Syncing state, reason: updated observers
+11-26 16:35:21.063 I/PackageWatchdog(  530): Saving observer state to file
+11-26 16:35:21.064 I/PackageWatchdog(  530): Syncing health check requests for packages: {com.google.android.ext.services}
+11-26 16:35:21.065 I/ExplicitHealthCheckController(  530): Service not ready to get health check supported packages. Binding...
+11-26 16:35:21.069 I/ExplicitHealthCheckController(  530): Explicit health check service is bound
+11-26 16:35:21.071 I/TranscodeHelper( 1739): Empty transcode compat stale
+11-26 16:35:21.071 I/TranscodeHelper( 1739): Parsed 0 packages from resource
+11-26 16:35:21.071 I/TranscodeHelper( 1739): Parsed 8 packages from device config
+11-26 16:35:21.076 I/MediaProvider( 1739): Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+11-26 16:35:21.077 I/ExplicitHealthCheckController(  530): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-26 16:35:21.077 I/ExplicitHealthCheckController(  530): Service initialized, syncing requests
+11-26 16:35:21.078 I/PackageWatchdog(  530): Syncing health check requests for packages: {com.google.android.ext.services}
+11-26 16:35:21.078 I/MediaProvider( 1739): Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+11-26 16:35:21.079 D/ExplicitHealthCheckController(  530): Getting health check supported packages
+11-26 16:35:21.081 I/ExplicitHealthCheckController(  530): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.081 I/MediaApplication( 1739): PhotoPickerSettingsActivity is now disabled.
+11-26 16:35:21.081 D/PackageWatchdog(  530): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.081 I/PackageWatchdog(  530): Updated health check state for package com.google.android.ext.services: INACTIVE -> PASSED
+11-26 16:35:21.081 I/PackageWatchdog(  530): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.082 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:21.082 D/ExplicitHealthCheckController(  530): Getting health check requested packages
+11-26 16:35:21.083 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+11-26 16:35:21.083 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+11-26 16:35:21.084 D/ExplicitHealthCheckController(  530): Getting health check supported packages
+11-26 16:35:21.085 I/ExplicitHealthCheckController(  530): Explicit health check requested packages []
+11-26 16:35:21.086 I/ExplicitHealthCheckController(  530): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.086 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+11-26 16:35:21.086 D/PackageWatchdog(  530): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.086 I/ExplicitHealthCheckController(  530): No more health check requests, unbinding...
+11-26 16:35:21.089 I/ExplicitHealthCheckController(  530): Explicit health check service is unbound
+11-26 16:35:21.089 I/ExplicitHealthCheckController(  530): Service not ready to get health check requested packages. Binding...
+11-26 16:35:21.092 I/ExplicitHealthCheckController(  530): Explicit health check service is bound
+11-26 16:35:21.094 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+11-26 16:35:21.096 I/ExplicitHealthCheckController(  530): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-26 16:35:21.096 I/ExplicitHealthCheckController(  530): Service initialized, syncing requests
+11-26 16:35:21.097 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:21.097 D/ExplicitHealthCheckController(  530): Getting health check supported packages
+11-26 16:35:21.097 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+11-26 16:35:21.098 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+11-26 16:35:21.099 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+11-26 16:35:21.099 I/ExplicitHealthCheckController(  530): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.099 D/PackageWatchdog(  530): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.099 D/ExplicitHealthCheckController(  530): Getting health check requested packages
+11-26 16:35:21.101 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+11-26 16:35:21.101 W/A       ( 1838): Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+11-26 16:35:21.101 W/A       ( 1838): Can't format flag bindle_flags__bloblobber_blob to integer.
+11-26 16:35:21.101 W/A       ( 1838): Can't format flag bindle_flags__velour_jar to integer.
+11-26 16:35:21.102 I/ExplicitHealthCheckController(  530): Explicit health check requested packages []
+11-26 16:35:21.102 I/ExplicitHealthCheckController(  530): No more health check requests, unbinding...
+11-26 16:35:21.107 I/RescueParty(  530): Starting to observe: [android], updated namespace: surface_flinger_native_boot
+11-26 16:35:21.113 I/ExplicitHealthCheckController(  530): Explicit health check service is unbound
+11-26 16:35:21.114 I/RescueParty(  530): Starting to observe: [android], updated namespace: activity_manager_native_boot
+11-26 16:35:21.117 I/PackageWatchdog(  530): Saving observer state to file
+11-26 16:35:21.122 E/SettingsToPropertiesMapper(  530): key=persist.device_config.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
+11-26 16:35:21.127 I/PackageWatchdog(  530): Syncing state, reason: observing new packages
+11-26 16:35:21.127 D/PackageWatchdog(  530): rescue-party-observer added the following packages to monitor [android]
+11-26 16:35:21.127 I/PackageWatchdog(  530): Syncing state, reason: updated observers
+11-26 16:35:21.127 I/PackageWatchdog(  530): Not pruning observers, elapsed time: 0ms
+11-26 16:35:21.127 I/PackageWatchdog(  530): Syncing state, reason: observing new packages
+11-26 16:35:21.127 I/PackageWatchdog(  530): Not pruning observers, elapsed time: 0ms
+11-26 16:35:21.127 D/PackageWatchdog(  530): rescue-party-observer added the following packages to monitor [android]
+11-26 16:35:21.127 I/PackageWatchdog(  530): Syncing state, reason: updated observers
+11-26 16:35:21.127 I/PackageWatchdog(  530): Not pruning observers, elapsed time: 0ms
+11-26 16:35:21.128 I/PackageWatchdog(  530): Saving observer state to file
+11-26 16:35:21.129 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:21.129 I/ExplicitHealthCheckController(  530): Service not ready to get health check supported packages. Binding...
+11-26 16:35:21.134 I/OpaEligibilityChecker( 1838): send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+11-26 16:35:21.134 I/A       ( 1838): NGA enabled in interactor.
+11-26 16:35:21.137 I/FedAssExpListener( 1838): Fed-ass not supported for signed out users.
+11-26 16:35:21.139 I/ExplicitHealthCheckController(  530): Explicit health check service is bound
+11-26 16:35:21.141 I/ExplicitHealthCheckController(  530): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-26 16:35:21.141 I/ExplicitHealthCheckController(  530): Service initialized, syncing requests
+11-26 16:35:21.142 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:21.142 D/ExplicitHealthCheckController(  530): Getting health check supported packages
+11-26 16:35:21.143 I/FedAssExpListener( 1838): Successfully processed experiments changed.
+11-26 16:35:21.145 I/ExplicitHealthCheckController(  530): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.145 D/PackageWatchdog(  530): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:21.146 D/ExplicitHealthCheckController(  530): Getting health check requested packages
+11-26 16:35:21.150 I/ExplicitHealthCheckController(  530): Explicit health check requested packages []
+11-26 16:35:21.150 I/ExplicitHealthCheckController(  530): No more health check requests, unbinding...
+11-26 16:35:21.153 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:21.154 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:21.155 I/ExplicitHealthCheckController(  530): Explicit health check service is unbound
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): Invalid input from icing corpus JSON flag.
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at android.util.JsonReader.peek(JsonReader.java:345)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.libraries.i.ae.run(PG:1)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.libraries.i.k.run(PG:2)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at com.google.android.libraries.i.p.run(PG:4)
+11-26 16:35:21.161 W/CorpusConfigHelper( 1838): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:21.174 W/CCTFlatFileLogStore( 6521): Excessive logging: 16 events, 123649 bytes from log source PHENOTYPE last 66s
+11-26 16:35:21.189 I/Icing   ( 6593): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+11-26 16:35:21.193 I/Icing   ( 6593): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+11-26 16:35:21.217 I/.gms.persistent( 6521): Background concurrent copying GC freed 285881(10MB) AllocSpace objects, 13(1968KB) LOS objects, 49% free, 14MB/29MB, paused 891us,22us total 227.875ms
+11-26 16:35:21.254 W/Icing   ( 6593): No valid account for uploading user actions
+11-26 16:35:21.282 D/ShellBackPreview(  875): Finishing gesture with event action: 1
+11-26 16:35:21.282 D/ShellBackPreview(  875): onGestureFinished() mTriggerBack == false
+11-26 16:35:21.283 D/ShellBackPreview(  875): BackAnimationController: finishBackNavigation()
+11-26 16:35:21.286 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:21.287 D/audioserver(  413): -129
+11-26 16:35:21.300 I/Icing   ( 6593): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+11-26 16:35:21.306 D/AudioFlinger(  413): mixer(0x7e5ce2da3930) throttle end: throttle time(44)
+11-26 16:35:21.312 W/Icing   ( 6593): No valid account for uploading user actions
+11-26 16:35:21.339 D/AudioFlinger(  413): mixer(0x7e5ce2da3930) throttle end: throttle time(8)
+11-26 16:35:21.345 I/Icing   ( 6593): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+11-26 16:35:21.361 I/Icing   ( 6593): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+11-26 16:35:21.387 W/Icing   ( 6593): No valid account for uploading user actions
+11-26 16:35:21.390 D/EGL_emulation( 5246): app_time_stats: avg=1199.31ms min=5.98ms max=11039.54ms count=10
+11-26 16:35:21.404 I/Icing   ( 6593): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+11-26 16:35:21.412 I/earchbox:search( 1838): Background young concurrent copying GC freed 381334(17MB) AllocSpace objects, 18(1104KB) LOS objects, 49% free, 19MB/38MB, paused 416us,26us total 184.212ms
+11-26 16:35:21.475 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:21.475 D/audioserver(  413): -129
+11-26 16:35:21.522 D/TrafficStats( 5246): tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.523 D/TrafficStats( 5246): tagSocket(220) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.531 D/TrafficStats( 5246): tagSocket(224) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.536 D/TrafficStats( 5246): tagSocket(223) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.553 D/TrafficStats( 5246): tagSocket(218) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.562 I/.gms.persistent( 6521): Compiler allocated 5020KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
+11-26 16:35:21.680 I/UserMessagingPlatform( 5246): Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("B3EEABB8EE11C2BE770B684D95219ECB") to set this as a debug device.
+11-26 16:35:21.683 D/UserMessagingPlatform( 5246): Stored info not exists: IABTCF_TCString
+11-26 16:35:21.683 D/UserMessagingPlatform( 5246): Stored info not exists: IABGPP_HDR_GppString
+11-26 16:35:21.683 D/UserMessagingPlatform( 5246): Stored info not exists: IABGPP_GppSID
+11-26 16:35:21.683 D/UserMessagingPlatform( 5246): Stored info not exists: IABUSPrivacy_String
+11-26 16:35:21.702 D/BoundBrokerSvc( 6593): onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:21.702 D/BoundBrokerSvc( 6593): Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:21.715 D/TrafficStats( 5246): tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.773 D/TrafficStats( 5246): tagSocket(212) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.781 D/TrafficStats( 5246): tagSocket(230) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.787 W/WindowOnBackDispatcher( 5246): sendCancelIfRunning: isInProgress=falsecallback=ft7@c5a01ae
+11-26 16:35:21.790 D/CoreBackPreview(  530): Window{7b5fadb u0 com.appostrophe.scrl/com.appostrophe.scrl.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7df8c60, mPriority=-1, mIsAnimationCallback=false}
+11-26 16:35:21.807 D/TrafficStats( 5246): tagSocket(245) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.807 D/TrafficStats( 5246): tagSocket(246) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.835 D/TrafficStats( 5246): tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:21.938 D/UserMessagingPlatform( 5246): Action[clear]: {"keys":["UMP_eids"]}
+11-26 16:35:21.940 D/UserMessagingPlatform( 5246): Action[write]: {"UMP_consentModeValues":"4444","IABTCF_CmpSdkID":300,"IABTCF_gdprApplies":0}
+11-26 16:35:21.941 D/UserMessagingPlatform( 5246): Writing to storage: [UMP_consentModeValues] 4444
+11-26 16:35:21.944 D/UserMessagingPlatform( 5246): Writing to storage: [IABTCF_CmpSdkID] 300
+11-26 16:35:21.944 D/UserMessagingPlatform( 5246): Writing to storage: [IABTCF_gdprApplies] 0
+11-26 16:35:21.972 D/UserMessagingPlatform( 5246): Action[write]: {"UMP_cdd":"ChMyNDc0Mjc1MzIxMzk2NDE0Mjg3EgwI8qSg2AYQoMOmkwI="}
+11-26 16:35:21.974 D/UserMessagingPlatform( 5246): Writing to storage: [UMP_cdd] ChMyNDc0Mjc1MzIxMzk2NDE0Mjg3EgwI8qSg2AYQoMOmkwI=
+11-26 16:35:22.178 D/AppLovinSdk( 5246): [AppLovinPrivacySettings] setDoNotSell()
+11-26 16:35:22.217 D/AppLovinSdk( 5246): [AppLovinSdk] 
+11-26 16:35:22.217 D/AppLovinSdk( 5246): ========================================
+11-26 16:35:22.217 D/AppLovinSdk( 5246): SDK Session Begin
+11-26 16:35:22.217 D/AppLovinSdk( 5246): ========================================
+11-26 16:35:22.258 D/StatusBarIconController(  875): ignoring old pipeline callback because the new wifi icon is enabled
+11-26 16:35:22.387 D/ConnectivityService(  530): requestNetwork for uid/pid:10190/5246 activeRequest: null callbackRequest: 164 [NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-26 16:35:22.419 D/WifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.420 D/UntrustedWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.421 D/OemPaidWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.423 D/MultiInternetWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.423 D/ConnectivityService(  530): NetReassign [165 : null → 100] [c 0] [a 18] [i 9]
+11-26 16:35:22.749 D/CompatibilityChangeReporter( 5246): Compat change id reported: 171228096; UID 10190; state: ENABLED
+11-26 16:35:22.847 D/ConnectivityService(  530): requestNetwork for uid/pid:10190/5246 activeRequest: null callbackRequest: 166 [NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-26 16:35:22.857 D/WifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.863 D/UntrustedWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.864 D/OemPaidWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.865 D/MultiInternetWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:22.867 D/ConnectivityService(  530): NetReassign [167 : null → 100] [c 2] [a 5] [i 12]
+11-26 16:35:22.880 D/ConnectivityService(  530): NetReassign [no changes] [c 1] [a 7] [i 3]
+11-26 16:35:23.106 W/OpenGLRenderer( 5246): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-26 16:35:23.107 W/OpenGLRenderer( 5246): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-26 16:35:23.196 I/Choreographer( 5246): Skipped 36 frames!  The application may be doing too much work on its main thread.
+11-26 16:35:23.256 I/BistoDBWrapper( 1838): Close DB
+11-26 16:35:23.349 W/cr_media( 5246): BLUETOOTH_CONNECT permission is missing.
+11-26 16:35:23.354 W/cr_media( 5246): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+11-26 16:35:23.579 I/cr_LibraryLoader( 5676): Successfully loaded native library
+11-26 16:35:23.582 I/cr_CachingUmaRecorder( 5676): Flushed 2 samples from 2 histograms.
+11-26 16:35:23.641 W/SystemServiceRegistry( 5676): No service published for: uimode
+11-26 16:35:23.711 I/ppostrophe.scrl( 5246): Background young concurrent copying GC freed 333352(14MB) AllocSpace objects, 30(1244KB) LOS objects, 20% free, 49MB/61MB, paused 11.517ms,41us total 1.056s
+11-26 16:35:24.111 D/EGL_emulation( 5246): app_time_stats: avg=157.81ms min=5.15ms max=2310.45ms count=17
+11-26 16:35:24.302 I/FontLog ( 6521): (REDACTED) Updating from directory version %d to %d from disk
+11-26 16:35:24.355 D/android.hardware.audio@7.1-impl.ranchu(  361): threadLoop: entering standby, frames: 1683136
+11-26 16:35:24.410 I/FontLog ( 6521): (REDACTED) Using directory in FlatBuffer format
+11-26 16:35:24.426 I/FontLog ( 6521): (REDACTED) Received query %s, URI %s
+11-26 16:35:24.430 I/FontLog ( 6521): (REDACTED) Query [%s] resolved to %s
+11-26 16:35:24.467 I/FontLog ( 6521): (REDACTED) Fetch %s end status %s
+11-26 16:35:24.534 I/FontLog ( 6521): (REDACTED) Pulling font file for id = %d, cache size = %d
+11-26 16:35:24.565 I/FontLog ( 6521): (REDACTED) Received query %s, URI %s
+11-26 16:35:24.566 I/FontLog ( 6521): (REDACTED) Query [%s] resolved to %s
+11-26 16:35:24.571 I/FontLog ( 6521): (REDACTED) Fetch %s end status %s
+11-26 16:35:24.597 I/FontLog ( 6521): (REDACTED) Pulling font file for id = %d, cache size = %d
+11-26 16:35:24.618 I/FontLog ( 6521): (REDACTED) Received query %s, URI %s
+11-26 16:35:24.619 I/FontLog ( 6521): (REDACTED) Query [%s] resolved to %s
+11-26 16:35:24.629 I/FontLog ( 6521): (REDACTED) Font PFD returned from cache for %s
+11-26 16:35:24.630 I/FontLog ( 6521): (REDACTED) Fetch %s end status %s
+11-26 16:35:24.679 I/FontLog ( 6521): (REDACTED) Pulling font file for id = %d, cache size = %d
+11-26 16:35:24.700 I/FontLog ( 6521): (REDACTED) Received query %s, URI %s
+11-26 16:35:24.701 I/FontLog ( 6521): (REDACTED) Query [%s] resolved to %s
+11-26 16:35:24.709 I/FontLog ( 6521): (REDACTED) Font PFD returned from cache for %s
+11-26 16:35:24.709 I/FontLog ( 6521): (REDACTED) Fetch %s end status %s
+11-26 16:35:24.857 I/FontLog ( 6521): (REDACTED) Pulling font file for id = %d, cache size = %d
+11-26 16:35:25.143 D/EGL_emulation( 5246): app_time_stats: avg=111.78ms min=10.01ms max=307.43ms count=9
+11-26 16:35:25.650 I/gle.android.gms( 6593): Background young concurrent copying GC freed 127232(4951KB) AllocSpace objects, 16(1116KB) LOS objects, 34% free, 10MB/16MB, paused 17.948ms,20us total 85.608ms
+11-26 16:35:25.849 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:25.986 I/Ads     ( 5246): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1117)
+11-26 16:35:26.302 I/AdInternalSettings( 5246): Test mode device hash: b755e07b-8ce0-4dde-8cf2-4e0814666208
+11-26 16:35:26.303 I/AdInternalSettings( 5246): When testing your app with Facebook's ad units you must specify the device hashed ID to ensure the delivery of test ads, add the following code before loading an ad: AdSettings.addTestDevice("b755e07b-8ce0-4dde-8cf2-4e0814666208");
+11-26 16:35:26.313 I/SDKTypeConfig( 5246): setSdkTypeFactory: 
+11-26 16:35:26.414 D/TrafficStats( 5246): tagSocket(346) with statsTag=0xf00d, statsUid=-1
+11-26 16:35:26.485 W/System  ( 6521): A resource failed to call close. 
+11-26 16:35:26.515 D/InMobiMediationAdapter( 5246): InMobi SDK initialized.
+11-26 16:35:26.524 D/TrafficStats( 5246): tagSocket(345) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:26.567 I/System.out( 5246): [m2b{Active}@86a9fa2, java.util.concurrent.ThreadPoolExecutor@b558433[Running, pool size = 4, active threads = 1, queued tasks = 0, completed tasks = 13]]
+11-26 16:35:26.574 I/System.out( 5246): [m2b{Active}@86a9fa2, java.util.concurrent.ThreadPoolExecutor@b558433[Running, pool size = 4, active threads = 2, queued tasks = 0, completed tasks = 13]]
+11-26 16:35:26.704 D/StatusBarIconController(  875): ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-26 16:35:26.775 D/EGL_emulation( 5246): app_time_stats: avg=534.99ms min=19.45ms max=1109.76ms count=3
+11-26 16:35:27.067 I/System.out( 5246): [m2b{Active}@308246c, java.util.concurrent.Executors$FinalizableDelegatedExecutorService@d189a35]
+11-26 16:35:27.090 I/System.out( 5246): [m2b{Active}@308246c, java.util.concurrent.Executors$FinalizableDelegatedExecutorService@d189a35]
+11-26 16:35:27.137 D/ConnectivityService(  530): requestNetwork for uid/pid:10190/5246 activeRequest: null callbackRequest: 169 [NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-26 16:35:27.142 D/ConnectivityService(  530): NetReassign [170 : null → 100] [c 0] [a 1] [i 2]
+11-26 16:35:27.143 D/WifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:27.143 D/UntrustedWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:27.143 D/OemPaidWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:27.143 D/MultiInternetWifiNetworkFactory(  530): got request NetworkRequest [ REQUEST id=170, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.appostrophe.scrl UnderlyingNetworks: Null] ]
+11-26 16:35:27.157 I/ppostrophe.scrl( 5246): Waiting for a blocking GC ClassLinker
+11-26 16:35:27.434 W/ppostrophe.scrl( 5246): Cleared Reference was only reachable from finalizer (only reported once)
+11-26 16:35:27.714 D/AndroidRuntime( 7417): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 16:35:27.727 I/ppostrophe.scrl( 5246): Background concurrent copying GC freed 163817(14MB) AllocSpace objects, 558(36MB) LOS objects, 25% free, 70MB/94MB, paused 1.079ms,122us total 1.078s
+11-26 16:35:27.731 I/AndroidRuntime( 7417): Using default boot image
+11-26 16:35:27.731 I/AndroidRuntime( 7417): Leaving lock profiling enabled
+11-26 16:35:27.737 I/app_process( 7417): Using CollectorTypeCC GC.
+11-26 16:35:27.738 I/ppostrophe.scrl( 5246): WaitForGcToComplete blocked ClassLinker on Background for 581.072ms
+11-26 16:35:27.847 D/TrafficStats( 5246): tagSocket(197) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:27.896 D/nativeloader( 7417): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-26 16:35:27.930 D/app_process( 7417): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-26 16:35:27.930 D/app_process( 7417): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-26 16:35:27.942 W/app_process( 7417): Unexpected CPU variant for x86: x86_64.
+11-26 16:35:27.942 W/app_process( 7417): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-26 16:35:27.945 W/app_process( 7417): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-26 16:35:27.949 W/app_process( 7417): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-26 16:35:27.988 W/main    ( 7417): type=1400 audit(0.0:111): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:28.001 W/libc    ( 7417): Access denied finding property "ro.product.name_for_attestation"
+11-26 16:35:28.001 W/libc    ( 7417): Access denied finding property "ro.product.brand_for_attestation"
+11-26 16:35:28.001 W/libc    ( 7417): Access denied finding property "ro.product.model_for_attestation"
+11-26 16:35:28.018 D/AndroidRuntime( 7417): Calling main entry com.android.commands.uiautomator.Launcher
+11-26 16:35:28.000 W/main    ( 7417): type=1400 audit(0.0:112): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:28.000 W/main    ( 7417): type=1400 audit(0.0:113): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=85 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-26 16:35:28.046 D/UiAutomationConnection( 7417): Created on user UserHandle{0}
+11-26 16:35:28.046 I/UiAutomation( 7417): Initialized for user 0 on display 0
+11-26 16:35:28.046 W/UiAutomation( 7417): Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-26 16:35:28.054 D/AccessibilityManagerService(  530): changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-26 16:35:28.055 I/UiAutomationManager(  530): Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-26 16:35:28.061 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:28.065 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:28.067 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:28.068 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:28.068 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:28.069 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:28.070 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:28.071 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:28.071 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:28.071 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:28.072 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:28.074 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:28.086 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:28.093 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:28.093 I/A       ( 1838): NGA disabled since it's running Panthera and at least one a11y feature is on.
+11-26 16:35:28.094 I/A       ( 1838): Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+11-26 16:35:28.108 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:35:28.125 I/A       ( 1770): Unsubscribed to apa or classic variant change.
+11-26 16:35:28.154 I/A       ( 1770): [Memory] eligibility: StashEligibility{4}
+11-26 16:35:28.166 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:28.167 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:28.167 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:28.167 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:28.167 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:28.168 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:28.168 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:28.168 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:28.168 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:28.176 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:28.178 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:28.192 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:28.194 D/BatterySaverPolicy(  530): accessibility changed to true, updating policy.
+11-26 16:35:28.727 D/TTAD.SdkSettingsFetch( 5246): Start Try
+11-26 16:35:28.731 W/Settings( 5246): Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-26 16:35:28.994 I/ppostrophe.scrl( 5246): Background young concurrent copying GC freed 106451(9519KB) AllocSpace objects, 1327(64MB) LOS objects, 40% free, 35MB/59MB, paused 4.927ms,247us total 744.424ms
+11-26 16:35:29.242 I/AccessibilityNodeInfoDumper( 7417): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@b0c8; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(-21, 294 - 42, 819); boundsInWindow: Rect(-21, 294 - 42, 819); packageName: com.appostrophe.scrl; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+11-26 16:35:29.302 I/AccessibilityNodeInfoDumper( 7417): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@c53f; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1038, 294 - 1164, 819); boundsInWindow: Rect(1038, 294 - 1164, 819); packageName: com.appostrophe.scrl; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+11-26 16:35:29.380 W/pags_ssdk_handl( 5246): type=1400 audit(0.0:114): avc:  denied  { read } for  name="u:object_r:serialno_prop:s0" dev="tmpfs" ino=276 scontext=u:r:untrusted_app:s0:c190,c256,c512,c768 tcontext=u:object_r:serialno_prop:s0 tclass=file permissive=0 app=com.appostrophe.scrl
+11-26 16:35:29.397 W/libc    ( 5246): Access denied finding property "ro.serialno"
+11-26 16:35:29.400 D/BatteryDataWatcher( 5246): obtainCurrentState: registerReceiver result is Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000010 (has extras) }
+11-26 16:35:29.415 W/Settings( 5246): Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-26 16:35:29.441 D/TrafficStats( 5246): tagSocket(387) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:29.446 D/TrafficStats( 5246): tagSocket(390) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:29.493 D/TrafficStats( 5246): tagSocket(392) with statsTag=0xdb6876e3, statsUid=-1
+11-26 16:35:29.508 W/AccessibilityNodeInfoDumper( 7417): Fetch time: 299ms
+11-26 16:35:29.513 W/WindowMagnificationMgr(  530): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-26 16:35:29.514 D/AccessibilityManagerService(  530): restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-26 16:35:29.517 I/AiAiEcho( 1738): Settings changed for uri: content://settings/secure/accessibility_enabled
+11-26 16:35:29.519 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:29.519 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:29.519 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:29.519 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:29.521 D/AndroidRuntime( 7417): Shutting down VM
+11-26 16:35:29.521 I/AiAiEcho( 1738): Predicting[0]: 
+11-26 16:35:29.521 I/AiAiEcho( 1738): EchoTargets: 
+11-26 16:35:29.521 I/AiAiEcho( 1738): Filtered by AiAi flag check: 
+11-26 16:35:29.521 I/AiAiEcho( 1738): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-26 16:35:29.524 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-26 16:35:29.525 I/AiAiEcho( 1738): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-26 16:35:29.530 I/A       ( 1838): NGA enabled in interactor.
+11-26 16:35:29.530 I/A       ( 1838): Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+11-26 16:35:29.534 I/A       ( 1770): Initializing all components
+11-26 16:35:29.535 I/A       ( 1770): onIsEnabledChanged, isEnabled: false
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.536 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.537 I/A       ( 1770): onOpaVisibilityChanged: false
+11-26 16:35:29.537 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.537 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.537 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.538 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.538 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.538 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.539 I/A       ( 1770): Setting session to type: NO_SESSION
+11-26 16:35:29.539 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.541 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.542 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.542 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.542 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.542 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.542 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.543 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.543 I/A       ( 1770): setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+11-26 16:35:29.548 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.549 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.550 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.550 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.550 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.550 W/A       ( 1770): Disposing empty manager. Did you forgot to subscribe observables?
+11-26 16:35:29.550 I/A       ( 1770): onDisabled. Registered: false
+11-26 16:35:29.554 I/A       ( 1770): State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+11-26 16:35:29.557 I/A       ( 1770): Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+11-26 16:35:29.558 I/A       ( 1770): onActiveStateChangeEvent: IDLE => IDLE
+11-26 16:35:29.559 I/A       ( 1770): #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+11-26 16:35:29.565 I/A       ( 1770): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+11-26 16:35:29.565 D/BatterySaverPolicy(  530): accessibility changed to false, updating policy.
+11-26 16:35:29.569 I/A       ( 1770): [Memory] eligibility: StashEligibility{6}
+11-26 16:35:29.572 I/NgaEntryPointEventSendr( 1770): setupConnection
+11-26 16:35:29.579 W/PageIndicator(  875): Total number of pages invalid: 0. Assuming 1 page.
+11-26 16:35:29.591 I/A       ( 1838): Creating pss binder().
+11-26 16:35:29.595 I/NgaEntryPointEventSendr( 1770): State changed: Disconnected => Connecting
+11-26 16:35:29.598 I/A       ( 1770): on opa visibility changed false
+11-26 16:35:29.599 I/A       ( 1770): on opa visibility changed false
+11-26 16:35:29.599 I/A       ( 1770): Initialize
+11-26 16:35:29.601 I/A       ( 1770): stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+11-26 16:35:29.604 I/NgaEntryPointEventSendr( 1770): onServiceConnected
+11-26 16:35:29.605 I/A       ( 1838): Calling beginBinderSession().
+11-26 16:35:29.606 I/A       ( 1838): beginBinderSession(): calling binder
+11-26 16:35:29.607 I/NgaEntryPointEventSendr( 1770): State changed: Connecting => Ready
+11-26 16:35:29.623 W/ActivityManager(  530): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+11-26 16:35:29.630 I/A       ( 1770): Successfully initialized all components
+11-26 16:35:29.648 I/NgaEntryPointEventSendr( 1770): State changed: Ready => Disconnected (onOpaDisconnected)
+11-26 16:35:29.654 I/PBSessionCacheImpl( 1838): Deleted sessionId[8085405178246059] from persistence.
+11-26 16:35:29.655 W/A       ( 1838): UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+11-26 16:35:29.667 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:29.667 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:29.669 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:29.672 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:29.672 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:30.013 I/StrategyCenter( 5246): before  realInterval=1795691130013
+11-26 16:35:30.013 I/StrategyCenter( 5246): after  realInterval=0
+11-26 16:35:30.041 W/Settings( 5246): Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-26 16:35:30.119 D/TrafficStats( 5246): tagSocket(213) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:30.187 D/TrafficStats( 5246): tagSocket(404) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:30.202 W/Settings( 5246): Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-26 16:35:30.573 I/.gms.persistent( 6521): Background young concurrent copying GC freed 209546(12MB) AllocSpace objects, 0(0B) LOS objects, 42% free, 17MB/29MB, paused 192us,26us total 112.580ms
+11-26 16:35:30.780 I/StrategyCenter( 5246): executing strategy fetch
+11-26 16:35:30.816 I/StrategyCenter( 5246): before  realInterval=0
+11-26 16:35:30.816 I/StrategyCenter( 5246): after  realInterval=3600000
+11-26 16:35:30.838 D/TrafficStats( 5246): tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:30.939 D/TrafficStats( 5246): tagSocket(209) with statsTag=0xffffffff, statsUid=-1
+11-26 16:35:30.955 I/ppostrophe.scrl( 5246): Background concurrent copying GC freed 92231(7774KB) AllocSpace objects, 842(39MB) LOS objects, 45% free, 28MB/52MB, paused 2.139ms,159us total 702.937ms
+11-26 16:35:30.998 D/TrafficStats( 5246): tagSocket(288) with statsTag=0x501bd108, statsUid=-1
+11-26 16:35:31.001 D/TrafficStats( 5246): tagSocket(198) with statsTag=0x48d6f147, statsUid=-1
+11-26 16:35:31.854 E/WifiStaIfaceAidlImpl(  530): installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+11-26 16:35:32.156 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:32.156 D/BoundBrokerSvc( 6593): onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:32.200 D/EGL_emulation( 5246): app_time_stats: avg=1084.95ms min=19.05ms max=5037.41ms count=5
+11-26 16:35:34.647 I/GnssLocationProvider(  530): WakeLock acquired by handleDownloadPsdsData()
+11-26 16:35:34.651 E/GnssPsdsDownloader(  530): No Long-Term PSDS servers were specified in the GnssConfiguration
+11-26 16:35:36.690 D/StatusBarIconController(  875): ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-26 16:35:36.704 D/EGL_emulation(  875): app_time_stats: avg=36630.68ms min=36630.68ms max=36630.68ms count=1
+11-26 16:35:37.206 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:37.207 D/audioserver(  413): -129
+11-26 16:35:37.219 D/AudioFlinger(  413): mixer(0x7e5ce2da3930) throttle end: throttle time(22)
+11-26 16:35:37.244 D/OomAdjuster(  530): Not killing cached processes
+11-26 16:35:37.250 D/BoundBrokerSvc( 6593): onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:37.251 D/BoundBrokerSvc( 6593): Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-26 16:35:37.272 D/EGL_emulation( 5246): app_time_stats: avg=193.01ms min=3.28ms max=4663.89ms count=25
+11-26 16:35:37.279 D/CoreBackPreview(  530): Window{f94d89a u0 com.appostrophe.scrl/com.appostrophe.scrl.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5e2edc0, mPriority=-1, mIsAnimationCallback=false}
+11-26 16:35:37.290 D/CoreBackPreview(  530): Window{f94d89a u0 com.appostrophe.scrl/com.appostrophe.scrl.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@88feaf9, mPriority=0, mIsAnimationCallback=true}
+11-26 16:35:37.291 D/StatusBarIconController(  875): ignoring old pipeline callback because the new wifi icon is enabled
+11-26 16:35:37.395 E/OpenGLRenderer( 5246): Unable to match the desired swap behavior.
+11-26 16:35:37.415 D/audioserver(  413): FGS Logger Transaction failed
+11-26 16:35:37.415 D/audioserver(  413): -129
+11-26 16:35:37.545 I/ImeTracker(  530): com.appostrophe.scrl:6edf1199: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-26 16:35:37.546 I/ImeTracker(  530): com.appostrophe.scrl:6edf1199: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-26 16:35:37.565 E/bwfc    ( 6521): Phenotype API error. Event # edax@30b30c17, EventCode: 5 [CONTEXT service_id=51 ]
+11-26 16:35:37.565 E/bwfc    ( 6521): bwdx: 29501: Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 5  but was 4)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:37.565 E/bwfc    ( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:37.566 I/GoogleInputMethodService( 1567): GoogleInputMethodService.onFinishInput():3227 
+11-26 16:35:37.569 I/GoogleInputMethodService( 1567): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+11-26 16:35:37.569 W/AsyncOperation( 6521): operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+11-26 16:35:37.569 W/AsyncOperation( 6521): OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 5  but was 4), resolution=null}]
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:37.569 W/AsyncOperation( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:37.570 I/GoogleInputMethodService( 1567): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.appostrophe.scrl fieldId=0 fieldName=null extras=null}, false)
+11-26 16:35:37.570 I/GoogleInputMethodService( 1567): GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+11-26 16:35:37.572 I/GoogleInputMethodService( 1567): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+11-26 16:35:37.574 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.574 I/KeyboardModeManager( 1567): KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+11-26 16:35:37.575 I/NormalModeController( 1567): NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+11-26 16:35:37.575 I/KeyboardModeManager( 1567): KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+11-26 16:35:37.581 E/A       ( 1838): Failed to commit flags to Phenotype. Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 5  but was 4) (29501)
+11-26 16:35:37.585 I/StyledKeyboardTheme( 1567): StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+11-26 16:35:37.586 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.587 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.588 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.590 W/SearchServiceCore( 1838): Abort, client detached.
+11-26 16:35:37.590 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.590 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.590 I/GoogleInputMethodService( 1567): GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+11-26 16:35:37.601 I/GoogleInputMethodService( 1567): GoogleInputMethodService.onCreateInputView():1768 onCreateInputView()
+11-26 16:35:37.608 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+11-26 16:35:37.611 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+11-26 16:35:37.611 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+11-26 16:35:37.616 W/JobScheduler(  530): Job didn't exist in JobStore: 1fa75cd #u0a132/-43 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+11-26 16:35:37.617 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+11-26 16:35:37.619 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.622 I/KeyboardViewUtil( 1567): KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+11-26 16:35:37.625 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+11-26 16:35:37.625 E/PhenotypeRegOp( 6593): Attempting to overwrite config package for com.google.android.gms.vision [CONTEXT service_id=231 ]
+11-26 16:35:37.638 I/DeviceModeUtil( 1567): DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+11-26 16:35:37.656 I/RescueParty(  530): Starting to observe: [android], updated namespace: runtime_native_boot
+11-26 16:35:37.656 I/PackageWatchdog(  530): Syncing state, reason: observing new packages
+11-26 16:35:37.656 D/PackageWatchdog(  530): rescue-party-observer added the following packages to monitor [android]
+11-26 16:35:37.656 I/PackageWatchdog(  530): Syncing state, reason: updated observers
+11-26 16:35:37.656 I/PackageWatchdog(  530): Not pruning observers, elapsed time: 0ms
+11-26 16:35:37.656 I/PackageWatchdog(  530): Saving observer state to file
+11-26 16:35:37.669 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:37.670 I/ExplicitHealthCheckController(  530): Service not ready to get health check supported packages. Binding...
+11-26 16:35:37.674 I/KeyboardModeManager( 1567): KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+11-26 16:35:37.677 I/AndroidIME( 1567): KeyboardViewManager.updateKeyboardBackgroundFrameVisibility():357 Set background frame visibility. old:8, new:8
+11-26 16:35:37.678 I/NormalModeController( 1567): NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+11-26 16:35:37.678 I/NormalModeController( 1567): NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+11-26 16:35:37.680 I/KeyboardModeManager( 1567): KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+11-26 16:35:37.680 I/ExplicitHealthCheckController(  530): Explicit health check service is bound
+11-26 16:35:37.702 I/ExplicitHealthCheckController(  530): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-26 16:35:37.702 I/ExplicitHealthCheckController(  530): Service initialized, syncing requests
+11-26 16:35:37.703 I/PackageWatchdog(  530): Syncing health check requests for packages: {}
+11-26 16:35:37.703 D/ExplicitHealthCheckController(  530): Getting health check supported packages
+11-26 16:35:37.706 I/ExplicitHealthCheckController(  530): Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:37.706 D/PackageWatchdog(  530): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+11-26 16:35:37.706 D/ExplicitHealthCheckController(  530): Getting health check requested packages
+11-26 16:35:37.712 I/ExplicitHealthCheckController(  530): Explicit health check requested packages []
+11-26 16:35:37.713 I/ExplicitHealthCheckController(  530): No more health check requests, unbinding...
+11-26 16:35:37.715 I/ExplicitHealthCheckController(  530): Explicit health check service is unbound
+11-26 16:35:38.981 E/bwfc    ( 6521): Phenotype API error. Event # edax@8ec0f172, EventCode: 5 [CONTEXT service_id=51 ]
+11-26 16:35:38.981 E/bwfc    ( 6521): bwdx: 29501: Stale snapshot for com.google.android.gms.security.safebrowsing#com.google.android.gms(change count changed - expected 3  but was 0)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:38.981 E/bwfc    ( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:38.984 W/AsyncOperation( 6521): operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+11-26 16:35:38.984 W/AsyncOperation( 6521): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.security.safebrowsing#com.google.android.gms(change count changed - expected 3  but was 0), resolution=null}]
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+11-26 16:35:38.984 W/AsyncOperation( 6521): 	at java.lang.Thread.run(Thread.java:1012)
+11-26 16:35:38.986 W/MobStoreFlagStore( 6593): Failed to commit due to stale snapshot for com.google.android.gms.security.safebrowsing#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
+11-26 16:35:38.991 I/bwir    ( 6521): updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+11-26 16:35:39.017 D/ActivityManager(  530): sync unfroze 1586 com.google.android.apps.wellbeing for 3
+11-26 16:35:39.032 D/ActivityManager(  530): sync unfroze 3234 com.google.android.tts for 3
+11-26 16:35:39.038 D/ActivityManager(  530): sync unfroze 1825 com.google.android.apps.youtube.music for 3
+11-26 16:35:39.044 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.046 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.048 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.050 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.053 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.054 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.056 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.057 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.057 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.058 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.058 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.059 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.061 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.061 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.064 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.064 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.065 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.065 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.065 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.066 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.071 I/NamespaceManager( 6521): (REDACTED) Package %s name not found! Using module version.
+11-26 16:35:39.086 I/PhenotypeBackgroundRecv( 3234): Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.tts
+11-26 16:35:39.092 D/PhenotypeUpdateService( 3300): onCreate called
+11-26 16:35:39.117 I/PhenotypeBackgroundRecv( 2857): Skipping com.google.android.finsky.instantapps which doesn't use ProcessStable flags.
+11-26 16:35:39.122 I/PhenotypeBackgroundRecv( 3234): Successfully updated snapshot for com.google.android.tts#com.google.android.tts
+11-26 16:35:39.131 D/PhenotypeUpdateService( 3300): Updating Phenotype configs
+11-26 16:35:39.188 W/CCTFlatFileLogStore( 6521): Excessive logging: 32 events, 160139 bytes from log source PHENOTYPE last 84s
