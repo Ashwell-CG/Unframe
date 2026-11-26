@@ -7,41 +7,45 @@ Last updated: 2026-11-26. Branch: `feature/phase-1-foundation`. Update this file
 | # | Task | Status |
 |---|---|---|
 | 1 | Inspect repository and research docs | Done |
-| 2 | Verify Flutter, Dart, Android SDK, Java, browsers | Done. Flutter 3.50.1 and Android SDK installed with approval. Visual Studio not needed |
+| 2 | Verify Flutter, Dart, Android SDK, Java, browsers | Done. Flutter 3.50.1 and Android SDK installed with approval |
 | 3 | Approval before installing dependencies | Done |
-| 4 | Initialise Flutter project (Unframe) | Done (commit `bdb3af7`) |
-| 5 | Configure Android, iOS, Web targets | Scaffolded. iOS not buildable on this Windows machine |
-| 6 | Feature-based architecture | In progress (`lib/features`, `lib/app`) |
+| 4 | Initialise Flutter project (Unframe) | Done |
+| 5 | Configure Android, iOS, Web targets | Done for Android and web. iOS scaffolded but not built (needs macOS) |
+| 6 | Feature-based architecture | Done (`lib/app`, `lib/features`, `lib/engine`, `lib/platform`) |
 | 7 | Separate shared core from platform adapters | Done: `packages/unframe_core` (pure Dart) + `lib/platform` |
 | 8 | Interfaces between document, canvas, render, export, storage, UI | Done in core `ports.dart` |
-| 9 | Responsive layouts | In progress |
-| 10 | Linting, formatting, tests | Core done (30 tests). App in progress |
-| 11 | GitHub Actions | In progress |
-| 12 | README, CONTRIBUTING, issue and PR templates | In progress |
-| 13 | Branch and commit conventions | Done (CONTRIBUTING.md, CLAUDE.md) |
-| 14 | ADRs | In progress |
-| 15 | Roadmap | In progress |
-| 16 | Two-workstream backlog | In progress |
-| 17 | Reproducible setup docs | In progress |
-| 18 | Android emulator verification | Upcoming |
-| 19 | Web run and production build | Upcoming |
-| 20 | Deployment configuration (not deployed) | Upcoming |
+| 9 | Responsive layouts | Done (phone, tablet, desktop breakpoints) |
+| 10 | Linting, formatting, tests | Done. 10 app tests, 30 core tests |
+| 11 | GitHub Actions | Configured. Not yet run on GitHub |
+| 12 | README, CONTRIBUTING, issue and PR templates | Done |
+| 13 | Branch and commit conventions | Done (CONTRIBUTING.md, CLAUDE.md, ADR 0007) |
+| 14 | ADRs | Done (0001-0008) |
+| 15 | Roadmap | Done |
+| 16 | Two-workstream backlog | Done |
+| 17 | Reproducible setup docs | Done (docs/SETUP.md) |
+| 18 | Android emulator verification | Done on API 34 x86_64 emulator (debug APK). No physical device |
+| 19 | Web run and production build | Done. Chrome full flow, Edge and Firefox render checks. See COMPATIBILITY.md |
+| 20 | Deployment configuration (not deployed) | Done (docs/DEPLOYMENT.md, manual web-build workflow, no publish step) |
 
 ## Completed milestones
 
 | Date | Commit | Summary |
 |---|---|---|
-| 2026-11-26 | `bdb3af7` | Pure-Dart core (document model, canvas math, history, export planning) and Flutter scaffold. Core: analyze clean, 30 tests pass |
+| 2026-11-26 | `bdb3af7` | Pure-Dart core and Flutter scaffold |
+| 2026-11-26 | `deab8ad` | CLAUDE.md, ADRs, roadmap, backlogs, setup, CI, PR and issue templates |
+| 2026-11-26 | `09539fc` | CONTRIBUTING collaboration workflow |
+| 2026-11-26 | `0e50845` | Platform adapters and rendering engine |
+| 2026-11-26 | `ca8cf38` | Responsive app shell and editor vertical slice |
 
 ## Ongoing
 
-- Responsive application shell and editor vertical slice (Developer B area, started in the original session).
-- CI, documentation, ADRs and backlogs.
+- Pull request `feature/phase-1-foundation` into `develop` (review by the second developer, not auto-merged).
+- First CI run on GitHub.
 
 ## Upcoming
 
-See [ROADMAP.md](ROADMAP.md) and the per-developer backlogs in [backlog/](backlog/).
+Phase 2 (editor core): see [ROADMAP.md](ROADMAP.md) and the backlogs in [backlog/](backlog/). First tasks: A-01 persistent assets, A-05 and A-10 export (native sink, JPEG), B-02/B-03 editor layouts and interactions.
 
-## Not verified yet
+## Not verified
 
-iOS builds and Safari behaviour. Nothing in this repository claims they work.
+iOS builds and Safari behaviour, physical Android devices, mobile-web export and import, release APK. Details and blockers: [COMPATIBILITY.md](COMPATIBILITY.md).
