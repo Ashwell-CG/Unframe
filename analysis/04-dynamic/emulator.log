@@ -191,3 +191,48 @@ WARNING      | UpdateCheck: Failure: Couldn't resolve host name
 INFO         | Created extended window in 812.427ms
 INFO         | Critical: UpdateLayeredWindowIndirect failed for ptDst=(574, -788), size=(375x26), dirty=(375x26 0, 0) (A device attached to the system is not functioning.) (:0, )
 INFO         | Boot completed in 1151187 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\platform-tools\adb.exe -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb.exe: device offline'
+INFO         | IPv4 server found: 172.19.2.254
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | IPv4 server found: 172.19.2.254
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | IPv4 server found: 172.19.2.254
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: c0f0:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: d8f6:3426:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: a804:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
+INFO         | Ignore IPv6 address: 3810:3526:1501:0:c0f0:3426:1501:0
