@@ -15,6 +15,9 @@
 /analysis/02-static/apktool/
 /analysis/02-static/native/
 /analysis/02-static/jadx.log
+# Runtime captures (screenshots, logs, dumps) of the reference app stay local; only written findings are tracked
+/analysis/04-dynamic/*
+!/analysis/04-dynamic/*.md
 /analysis/**/*.apk
 /analysis/**/*.xapk
 /analysis/**/*.so

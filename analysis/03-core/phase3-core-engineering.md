@@ -108,9 +108,9 @@ The seamless effect comes from geometry. An item overlapping a seam is a member 
 
 ## 11. High-resolution image export
 
-* Resolution: fixed **1080 px per panel width**, height `1080·ratioFactor` (e.g. 1080×1350 for 4:5). This is Instagram's native size and is not upscaled. VERIFIED (`panelWidth` derives from the 1080 unit).
+* Resolution: base **1080 px per panel width**, height `1080·ratioFactor` (e.g. 1080×1350 for 4:5). The export screen offers a **1×/2×/3× multiplier** (1080×1350 / 2160×2700 / 3240×4050), free tier. VERIFIED (static 1080 unit + runtime "Export Settings" sheet, Phase 4). Correction: an earlier static-only reading assumed a fixed 1080 output.
 * Per slide (`tc1` case 0): `Bitmap.createBitmap(panelW, panelH, ARGB_8888)` → `Canvas` → background drawable `setBounds(0,0,panelW,panelH)` → draw items. VERIFIED.
-* Size probe (`tc1` case 2): each slide bitmap is JPEG-compressed at q=100 into a counting stream to get the byte size. INFERRED purpose: analytics or a size check.
+* Size probe (`tc1` case 2): each slide bitmap is JPEG-compressed at q=100 into a counting stream to get the byte size. This drives the "Export size: ~N MB" estimate in Export Settings. VERIFIED at runtime.
 * Write (`h57`): `MediaStore.Images` (or `Video`) insert with `_display_name = "{prefix}-{timestampMs}-{0?}{index}"` (index zero-padded below 10, so gallery order matches carousel order), `relative_path = Pictures`, JPEG q=100. Internal files (thumbnails/stickers) are PNG q=100 under `filesDir`. VERIFIED.
 * `exported_project` table logs `{templateId, photoCount, panelCount, canvasWith, canvasHeight, isTemplate, exportedAt}`. VERIFIED.
 * Video slides: FFmpeg (JavaCPP + ffmpegkmp) with crop/scale/rotate filter strings from `RenderData`, corner-mask and border overlays. VERIFIED (classes/strings). Exact filter graph UNKNOWN.
