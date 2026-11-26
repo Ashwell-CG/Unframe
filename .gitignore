@@ -15,6 +15,7 @@
 !/analysis/
 
 # Unframe application (original code only)
+!/CLAUDE.md
 !/pubspec.yaml
 !/pubspec.lock
 !/analysis_options.yaml
