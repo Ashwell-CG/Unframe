@@ -1,5 +1,3 @@
-INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+﻿INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
 INFO         | Graphics backend: gfxstream
-ERROR        | Unknown AVD name [scrl_re], use -list-avds to see valid list.
-ERROR        | ANDROID_AVD_HOME is defined but there is no file scrl_re.ini in $ANDROID_AVD_HOME
-ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME\avd and $HOME\.android\avd)
+INFO         | Found systemPath C:\Ashwell\Project\Reverse Enginner\SCRL - REVERSE ENGINNER\tools\android-sdk\system-images\android-34\google_apis_playstore\x86_64\
