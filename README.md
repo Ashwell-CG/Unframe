@@ -5,7 +5,8 @@
 A mobile photo editor designed for continuous canvas editing, seamless carousel creation, intuitive image manipulation and high-resolution export.
 
 ![Status](https://img.shields.io/badge/status-research%20%26%20design-lightgrey)
-![Platform](https://img.shields.io/badge/platform-Android%20(planned)-3DDC84?logo=android&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20(planned)-lightgrey)
+![Stack](https://img.shields.io/badge/stack-Flutter%20%2B%20Rust%20(proposed)-blue)
 ![Docs](https://img.shields.io/badge/docs-Markdown%20%2B%20Mermaid-informational)
 
 Category: Mobile Photo Editing & Creative Design
@@ -61,9 +62,22 @@ Carousel posts are usually designed one slide at a time, so layouts that flow ac
 | Research tooling | JADX 1.5.7, Apktool 3.0.3, Android SDK emulator |
 | Helper scripts | Python 3 (standard library only) |
 
-### Application stack
+### Proposed application stack
 
-Not chosen yet. The candidate evaluation (Kotlin, Flutter, React Native, Swift, Skia, Rust) is in progress and will be published in `analysis/06-recommendations/`. The architecture design assumes a GPU-backed 2D renderer and an embedded SQLite store, but neither is final.
+A recommendation has been drafted ([analysis/06-recommendations/phase6-stack-recommendations.md](analysis/06-recommendations/phase6-stack-recommendations.md)) after comparing Kotlin, Flutter, React Native, Swift, Skia and Rust. None of it has been built yet, and it may change once prototyping starts.
+
+**Primary: Flutter UI with a Rust imaging core.** Alternative: Kotlin Multiplatform for the shared model and storage, with Compose on Android and SwiftUI/Metal on iOS, if native feel matters more than a single codebase.
+
+| Layer | Proposed choice |
+|---|---|
+| UI shell | Flutter 3.x (Impeller), Riverpod or Bloc |
+| Editor canvas | Custom `RenderBox` / `CustomPainter` over an immutable document |
+| Photo pipeline | Rust on `wgpu` (WGSL compute shaders), bridged with `flutter_rust_bridge` |
+| Resampling and decode | `fast_image_resize`, `image`, `zune-jpeg`; `libheif` / `libavif` for HEIC/AVIF |
+| Text | Flutter `Paragraph` with styled runs and per-line backgrounds |
+| Persistence | Document files (`doc.json`, journal, content-addressed assets) plus a SQLite index (`drift`) |
+| Export | One offscreen `PictureRecorder` per slide, encoded to JPEG/PNG and written in slide order |
+| Background removal | On-device: Apple Vision (iOS), ML Kit Subject Segmentation (Android), or a licensed ONNX model |
 
 ## Architecture (design)
 
@@ -121,7 +135,7 @@ Photo adjustments are designed as a non-destructive list of operations stored on
 │   ├── 03-core/             # core engineering study: canvas, export, undo, GPU, persistence
 │   ├── 04-dynamic/          # runtime observations from an emulator
 │   ├── 05-architecture/     # Unframe architecture, schema, export design, pseudocode
-│   ├── 06-recommendations/  # technology stack evaluation (in progress)
+│   ├── 06-recommendations/  # technology stack evaluation and recommendation
 │   └── scripts/             # Python research helpers
 └── .claude/                 # local automation (repository sync hook)
 ```
@@ -151,7 +165,7 @@ grep -rlE '<pattern>' <sources-dir> | python -I analysis/scripts/serfields.py <s
 |---|---|
 | Research | Done |
 | Architecture and schema design | Draft complete |
-| Technology stack decision | In progress |
+| Technology stack | Recommendation drafted, not final |
 | Prototype: canvas and export | Not started |
 | Editing features | Not started |
 | Public release | Not started |
