@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Unframe</title>
+  <style>
+    .mark { stroke: #181818; }
+    @media (prefers-color-scheme: dark) {
+      .mark { stroke: #f5f5f5; }
+    }
+  </style>
+  <g class="mark" fill="none" stroke="#181818" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 43V19H43 M85 19H109V43 M109 85V109H85 M43 109H19V85"/>
+    <path d="M43 85L88 40 M65 40H88V63"/>
+  </g>
+</svg>

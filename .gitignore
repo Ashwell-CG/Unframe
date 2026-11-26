@@ -3,6 +3,11 @@
 /*
 !/.gitignore
 !/README.md
+!/assets/
+/assets/*
+!/assets/branding/
+/assets/branding/*
+!/assets/branding/unframe.svg
 !/.claude/
 /.claude/*
 !/.claude/settings.json

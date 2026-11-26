@@ -1,6 +1,10 @@
-# Unframe
+<p align="center">
+  <img src="assets/branding/unframe.svg" alt="" width="112" height="112">
+</p>
 
-**Create beyond boundaries.**
+<h1 align="center">Unframe</h1>
+
+<p align="center"><strong>Create beyond boundaries.</strong></p>
 
 A mobile photo editor designed for continuous canvas editing, seamless carousel creation, intuitive image manipulation and high-resolution export.
 
