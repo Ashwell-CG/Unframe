@@ -14,6 +14,38 @@
 !/.claude/hooks/
 !/analysis/
 
+# Unframe application (original code only)
+!/pubspec.yaml
+!/pubspec.lock
+!/analysis_options.yaml
+!/.metadata
+!/.gitattributes
+!/.editorconfig
+!/CONTRIBUTING.md
+!/LICENSE
+!/lib/
+!/test/
+!/integration_test/
+!/android/
+!/ios/
+!/web/
+!/packages/
+!/docs/
+!/.github/
+!/tool/
+
+# Build outputs and local tooling, anywhere in the tree
+.dart_tool/
+build/
+.gradle/
+local.properties
+**/Pods/
+*.iml
+.idea/
+.flutter-plugins*
+GeneratedPluginRegistrant.*
+/tools/
+
 # Proprietary / large extracted material
 /analysis/02-static/xapk/
 /analysis/02-static/jadx/
