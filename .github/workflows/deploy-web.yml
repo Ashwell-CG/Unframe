@@ -1,0 +1,30 @@
+# Prepared only. Runs on manual trigger, builds the web app and stores it as an
+# artifact. There is deliberately NO publish step: add one only after the
+# owner approves a hosting target (see docs/DEPLOYMENT.md).
+name: Web build (manual, no publish)
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_href:
+        description: 'Base href, e.g. /Unframe/ for GitHub Pages'
+        default: '/'
+        required: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build web --release --base-href "${{ inputs.base_href }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-release
+          path: build/web
+          retention-days: 14
