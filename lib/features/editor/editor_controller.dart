@@ -23,6 +23,7 @@ class EditorState {
     this.viewport = const Viewport(),
     this.viewSize = Vec2.zero,
     this.message,
+    this.missingAssets = const {},
   });
 
   final UnframeDocument document;
@@ -35,6 +36,11 @@ class EditorState {
   /// One-shot user-facing message (snack bar); cleared after display.
   final String? message;
 
+  /// Asset ids the open project references but the store could not provide
+  /// (older project, cleared browser data, damaged file). Their layers render
+  /// as placeholders instead of failing.
+  final Set<String> missingAssets;
+
   Layer? get selected =>
       selectedId == null ? null : document.layerById(selectedId!);
 
@@ -46,6 +52,7 @@ class EditorState {
     Viewport? viewport,
     Vec2? viewSize,
     Object? message = _keep,
+    Set<String>? missingAssets,
   }) => EditorState(
     document: document ?? this.document,
     canUndo: canUndo ?? this.canUndo,
@@ -56,6 +63,7 @@ class EditorState {
     viewport: viewport ?? this.viewport,
     viewSize: viewSize ?? this.viewSize,
     message: identical(message, _keep) ? this.message : message as String?,
+    missingAssets: missingAssets ?? this.missingAssets,
   );
 }
 
@@ -94,13 +102,57 @@ class EditorController extends Notifier<EditorState> {
 
   // ---- document lifecycle
 
-  void newDocument({AspectRatioSpec aspect = AspectRatioSpec.portrait4x5}) =>
-      open(_blank(aspect: aspect));
+  Future<void> newDocument({
+    AspectRatioSpec aspect = AspectRatioSpec.portrait4x5,
+  }) => open(_blank(aspect: aspect));
 
-  void open(UnframeDocument doc) {
+  /// Opens [doc] immediately, then loads its photos from the asset store in the
+  /// background. The returned future completes when loading has finished; the
+  /// canvas repaints as each photo arrives.
+  Future<void> open(UnframeDocument doc) {
     _session = EditorSession(doc);
     state = EditorState(document: doc, viewSize: state.viewSize);
     fit();
+    return _assetsLoading = _loadAssets(doc);
+  }
+
+  int _openToken = 0;
+  Future<void> _assetsLoading = Future.value();
+
+  /// Decodes every photo [doc] references into [assetImagesProvider]. A photo
+  /// that is absent or undecodable is recorded in [EditorState.missingAssets]
+  /// and the project still opens.
+  Future<void> _loadAssets(UnframeDocument doc) async {
+    final token = ++_openToken;
+    final ids = {
+      for (final l in doc.layers)
+        if (l is ImageLayer && l.assetId != null) l.assetId!,
+    };
+    final store = ref.read(assetStoreProvider);
+    final missing = <String>{};
+    for (final id in ids) {
+      if (ref.read(assetImagesProvider).containsKey(id)) continue;
+      try {
+        final bytes = await store.get(id);
+        if (bytes == null) {
+          missing.add(id);
+        } else {
+          final photo = await decodePhoto(bytes, maxSide: kMaxDecodeSide);
+          if (!ref.mounted) return;
+          ref.read(assetImagesProvider.notifier).put(id, photo.image);
+        }
+      } on Object {
+        missing.add(id); // undecodable bytes count as missing
+      }
+      if (token != _openToken || !ref.mounted) return; // another project opened
+    }
+    if (missing.isEmpty) return;
+    state = state.copyWith(
+      missingAssets: missing,
+      message: missing.length == 1
+          ? '1 photo in this project could not be found. It is shown as a placeholder.'
+          : '${missing.length} photos in this project could not be found. They are shown as placeholders.',
+    );
   }
 
   // ---- viewport
@@ -254,7 +306,17 @@ class EditorController extends Notifier<EditorState> {
     String? error;
     for (final f in files) {
       try {
-        final id = await store.put(f.bytes, mimeType: f.mimeType);
+        // Persist before the photo becomes part of the project, so a saved
+        // project never references bytes that were not stored.
+        final String id;
+        try {
+          id = await store.put(f.bytes, mimeType: f.mimeType);
+        } on StorageFailure catch (e) {
+          error = e.quotaExceeded
+              ? 'Not enough storage to keep ${f.name}. Free some space or remove old projects.'
+              : e.message;
+          continue;
+        }
         final photo = await decodePhoto(f.bytes, maxSide: kMaxDecodeSide);
         images.put(id, photo.image);
         final doc = _session.document;
@@ -304,6 +366,7 @@ class EditorController extends Notifier<EditorState> {
   /// for the UI; never throws.
   Future<String> exportSlides(int scale) async {
     final caps = ref.read(deviceCapabilitiesProvider);
+    await _assetsLoading; // never export while photos are still loading
     try {
       final n = await ref
           .read(exportEngineProvider)
@@ -312,7 +375,10 @@ class EditorController extends Notifier<EditorState> {
             ExportOptions(slideWidthPx: 1080 * scale, format: ExportFormat.png),
             limits: caps.isWeb ? ExportLimits.mobileWeb : ExportLimits.native,
           );
-      return 'Exported $n slides';
+      final missing = state.missingAssets.length;
+      return missing == 0
+          ? 'Exported $n slides'
+          : 'Exported $n slides. $missing missing photo(s) were exported as placeholders.';
     } on ExportLimitException catch (e) {
       return e.toString();
     } on UnsupportedError catch (e) {

@@ -32,10 +32,10 @@ Covered by widget tests at 320, 390, 844x390, 820 and 1440 px wide (no overflow 
 |---|---|---|
 | Rendering | Impeller where supported (verified on Android) | CanvasKit (built and run). Wasm dry run passed; Skwasm build not run |
 | Persistence | Drift/SQLite (code compiled, not exercised in a run) | localStorage JSON (~5 MB quota, errors surfaced). IndexedDB/OPFS is not implemented yet |
-| Photo originals | In memory only, lost on restart | In memory only, lost on reload |
+| Photo originals | App-local files, content-addressed (verified on the Android emulator: survive a force-stop and relaunch) | IndexedDB, content-addressed (verified in Chrome: survive a full reload) |
 | Export formats | PNG only | PNG only |
 | Export delivery | Stub (Phase 2 message) | One download per slide |
-| Photo import | File picker via `file_selector`: not exercised | File picker and drag-and-drop: not exercised |
+| Photo import | System document picker via `file_selector`: verified on the emulator (one photo) | Drag-and-drop verified in Chrome using a synthetic drop event (not a real OS drag); file picker not exercised |
 | WebGPU | Not used | Not required; detected only for the inspector |
 
 ## Known limits
