@@ -41,7 +41,7 @@ Phase 1 pull request #1 and the `develop` to `main` pull request #2 are merged (
 | A-10 JPEG encoder | Upcoming |
 | B-02 to B-09 Editor layouts, interactions, projects and export UI | Upcoming |
 
-Checks on the A-01 branch (re-run 2026-11-27): `flutter analyze` clean, 29 app tests and 30 core tests pass. GitHub CI has run for the Phase 1 branch (reported green); the A-01 run was in progress when this was written.
+Checks on the A-01 branch (re-run 2026-11-27): `flutter analyze` clean, 29 app tests and 30 core tests pass. GitHub CI (reported by the verification session, not checked here): on `adda131` the push run (45959396013) and the pull_request run (45959400706) passed all three jobs (format/analyze/test, web build, Android debug APK). The earlier run on `afcd92e` (45958572062) was cancelled by the workflow's cancel-in-progress when `adda131` was pushed; that was not a failure. A-01 is PR #3.
 
 ## Completed milestones
 
