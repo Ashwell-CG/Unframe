@@ -6,6 +6,8 @@ import 'dart:js_interop_unsafe';
 import 'package:unframe_core/unframe_core.dart';
 import 'package:web/web.dart' as web;
 
+import 'indexed_db_asset_store.dart';
+
 DeviceCapabilities detectDeviceCapabilities() {
   final nav = web.window.navigator as JSObject;
   final storage = web.window.navigator.storage as JSObject;
@@ -19,6 +21,9 @@ DeviceCapabilities detectDeviceCapabilities() {
 }
 
 ExportSink createExportSink() => const DownloadExportSink();
+
+/// Photos live in IndexedDB (project JSON stays in localStorage for now).
+AssetStore createAssetStore() => IndexedDbAssetStore();
 
 DocumentRepository createDocumentRepository() =>
     LocalStorageDocumentRepository();

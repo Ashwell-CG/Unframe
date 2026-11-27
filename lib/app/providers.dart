@@ -5,7 +5,6 @@ import 'package:unframe_core/unframe_core.dart';
 
 import '../engine/flutter_slide_renderer.dart';
 import '../platform/file_selector_image_importer.dart';
-import '../platform/memory_stores.dart';
 import '../platform/platform.dart';
 
 // Composition root: the only place that binds core ports to adapters. Tests
@@ -25,7 +24,7 @@ final documentRepositoryProvider = Provider<DocumentRepository>(
   (_) => createDocumentRepository(),
 );
 
-final assetStoreProvider = Provider<AssetStore>((_) => MemoryAssetStore());
+final assetStoreProvider = Provider<AssetStore>((_) => createAssetStore());
 
 /// Decoded (size-capped) photos for painting, keyed by asset id.
 class AssetImages extends Notifier<Map<String, ui.Image>> {

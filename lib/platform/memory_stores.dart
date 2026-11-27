@@ -2,6 +2,8 @@ import 'dart:typed_data';
 
 import 'package:unframe_core/unframe_core.dart';
 
+import 'asset_ids.dart';
+
 /// Volatile repository: tests, previews and a safe fallback.
 class MemoryDocumentRepository implements DocumentRepository {
   final Map<String, UnframeDocument> _docs = {};
@@ -27,14 +29,15 @@ class MemoryDocumentRepository implements DocumentRepository {
   Future<void> delete(String id) async => _docs.remove(id);
 }
 
-/// Content-addressed in-memory asset store.
-/// Phase 1 only: originals are not persisted across reloads (see roadmap).
+/// Content-addressed in-memory asset store. Volatile: used by tests and as a
+/// fallback; the real stores are FileAssetStore (native) and
+/// IndexedDbAssetStore (web).
 class MemoryAssetStore implements AssetStore {
   final Map<String, Uint8List> _bytes = {};
 
   @override
   Future<String> put(Uint8List bytes, {String? mimeType}) async {
-    final id = 'a${_fnv1a(bytes).toRadixString(16)}-${bytes.length}';
+    final id = contentAssetId(bytes);
     _bytes[id] = bytes;
     return id;
   }
@@ -44,12 +47,4 @@ class MemoryAssetStore implements AssetStore {
 
   @override
   Future<void> remove(String id) async => _bytes.remove(id);
-
-  static int _fnv1a(Uint8List data) {
-    var h = 0x811c9dc5;
-    for (final b in data) {
-      h = ((h ^ b) * 0x01000193) & 0xFFFFFFFF;
-    }
-    return h;
-  }
 }
