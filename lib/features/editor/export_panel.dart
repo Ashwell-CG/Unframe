@@ -16,10 +16,12 @@ class _ExportPanelState extends ConsumerState<ExportPanel> {
   int _scale = 1;
   bool _busy = false;
 
-  Future<void> _export() async {
+  Future<void> _export(ExportMode mode) async {
     final messenger = ScaffoldMessenger.of(context);
     setState(() => _busy = true);
-    final msg = await ref.read(editorProvider.notifier).exportSlides(_scale);
+    final msg = await ref
+        .read(editorProvider.notifier)
+        .exportSlides(_scale, mode: mode);
     if (!mounted) return;
     setState(() => _busy = false);
     messenger.showSnackBar(SnackBar(content: Text(msg)));
@@ -29,6 +31,7 @@ class _ExportPanelState extends ConsumerState<ExportPanel> {
   Widget build(BuildContext context) {
     final canvas = ref.watch(editorProvider.select((s) => s.document.canvas));
     final caps = ref.watch(deviceCapabilitiesProvider);
+    final canShare = ref.watch(shareSinkProvider) != null;
     final w = 1080 * _scale;
     final h = (w * canvas.slideHeight).round();
     final theme = Theme.of(context);
@@ -52,18 +55,9 @@ class _ExportPanelState extends ConsumerState<ExportPanel> {
           '${canvas.slideCount} slides, $w x $h px each, PNG',
           style: theme.textTheme.bodySmall,
         ),
-        if (!caps.isWeb) ...[
-          const SizedBox(height: 4),
-          Text(
-            'Saving to the gallery arrives in Phase 2.',
-            style: theme.textTheme.bodySmall?.copyWith(
-              color: theme.colorScheme.onSurfaceVariant,
-            ),
-          ),
-        ],
         const SizedBox(height: 12),
         FilledButton.icon(
-          onPressed: _busy ? null : _export,
+          onPressed: _busy ? null : () => _export(ExportMode.save),
           icon: _busy
               ? const SizedBox(
                   width: 16,
@@ -71,8 +65,22 @@ class _ExportPanelState extends ConsumerState<ExportPanel> {
                   child: CircularProgressIndicator(strokeWidth: 2),
                 )
               : const Icon(Icons.download_outlined),
-          label: Text(_busy ? 'Exporting...' : 'Export slides'),
+          label: Text(
+            _busy
+                ? 'Exporting...'
+                : caps.isWeb
+                ? 'Download slides'
+                : 'Save to gallery',
+          ),
         ),
+        if (canShare) ...[
+          const SizedBox(height: 8),
+          OutlinedButton.icon(
+            onPressed: _busy ? null : () => _export(ExportMode.share),
+            icon: const Icon(Icons.ios_share),
+            label: const Text('Share'),
+          ),
+        ],
       ],
     );
   }

@@ -44,6 +44,13 @@ class _FakeEncoder implements ImageEncoder {
   }) async => Uint8List.fromList([image.width & 0xff]);
 }
 
+class _ThrowingSink implements ExportSink {
+  _ThrowingSink(this.error);
+  final Object error;
+  @override
+  Future<void> save(List<ExportedFile> files) async => throw error;
+}
+
 class _FakeSink implements ExportSink {
   List<ExportedFile> saved = [];
   @override
@@ -175,5 +182,29 @@ void main() {
         expect(sink.saved.map((f) => f.mimeType).toSet(), {'image/jpeg'});
       },
     );
+
+    test('a sink passed to run replaces the default destination', () async {
+      final defaultSink = _FakeSink();
+      final shareSink = _FakeSink();
+      await ExportEngine(
+        renderer: _FakeRenderer(),
+        encoder: _FakeEncoder(),
+        sink: defaultSink,
+      ).run(_doc(), const ExportOptions(), sink: shareSink);
+      expect(shareSink.saved.length, 3);
+      expect(defaultSink.saved, isEmpty);
+    });
+
+    test('a delivery error from the sink propagates unchanged', () async {
+      final engine = ExportEngine(
+        renderer: _FakeRenderer(),
+        encoder: _FakeEncoder(),
+        sink: _ThrowingSink(const ExportPermissionDenied()),
+      );
+      await expectLater(
+        engine.run(_doc(), const ExportOptions()),
+        throwsA(isA<ExportPermissionDenied>()),
+      );
+    });
   });
 }

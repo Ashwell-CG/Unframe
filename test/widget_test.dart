@@ -17,12 +17,19 @@ List<Override> _overrides() => [
   documentRepositoryProvider.overrideWithValue(MemoryDocumentRepository()),
 ];
 
-Future<void> _pumpAt(WidgetTester tester, Size size) async {
+Future<void> _pumpAt(
+  WidgetTester tester,
+  Size size, {
+  List<Override> extra = const [],
+}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
-    ProviderScope(overrides: _overrides(), child: const UnframeApp()),
+    ProviderScope(
+      overrides: [..._overrides(), ...extra],
+      child: const UnframeApp(),
+    ),
   );
   await tester.pump();
   await tester.pump();
@@ -60,8 +67,28 @@ void main() {
       await _pumpAt(tester, const Size(1440, 900));
       expect(tester.takeException(), isNull);
       expect(find.text('LAYERS'), findsOneWidget);
-      expect(find.text('Export slides'), findsOneWidget);
+      expect(find.text('Save to gallery'), findsOneWidget);
+      expect(find.text('Share'), findsOneWidget);
       expect(find.text('Selection'), findsOneWidget);
+    });
+
+    testWidgets('without a share sink (web) there is no Share button', (
+      tester,
+    ) async {
+      await _pumpAt(
+        tester,
+        const Size(1440, 900),
+        extra: [
+          deviceCapabilitiesProvider.overrideWithValue(
+            const DeviceCapabilities(isWeb: true),
+          ),
+          shareSinkProvider.overrideWithValue(null),
+        ],
+      );
+      expect(tester.takeException(), isNull);
+      expect(find.text('Download slides'), findsOneWidget);
+      expect(find.text('Share'), findsNothing);
+      expect(find.text('Save to gallery'), findsNothing);
     });
 
     testWidgets('narrow phone (320 px) does not overflow', (tester) async {
