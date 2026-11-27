@@ -2,11 +2,15 @@ import 'package:unframe_core/unframe_core.dart';
 
 import 'app_database.dart';
 import 'drift_document_repository.dart';
+import 'file_asset_store.dart';
 
 DeviceCapabilities detectDeviceCapabilities() =>
     const DeviceCapabilities(maxTextureSide: 8192);
 
 ExportSink createExportSink() => const UnsupportedExportSink();
+
+/// Photos live as files in the app's private storage.
+AssetStore createAssetStore() => FileAssetStore();
 
 /// Native projects persist to SQLite through Drift.
 DocumentRepository createDocumentRepository() =>

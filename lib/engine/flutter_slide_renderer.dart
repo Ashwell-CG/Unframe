@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart' hide Viewport;
 import 'package:unframe_core/unframe_core.dart';
 
@@ -100,10 +101,19 @@ class DecodedPhoto {
   final int originalHeight;
 }
 
-/// Decodes [bytes] with the longest side capped at [maxSide] pixels. Capping at
-/// decode time (not after) keeps memory bounded for big photos, which matters
-/// on mobile browsers.
-Future<DecodedPhoto> decodePhoto(Uint8List bytes, {int maxSide = 2048}) async {
+/// Decodes [bytes] with the longest side capped at [maxSide] pixels.
+///
+/// Native decodes straight to the capped size, which keeps memory bounded for
+/// big photos. The web engine does not implement `ImageDescriptor.width`, so
+/// there the photo is decoded once and then downscaled on a canvas (a larger
+/// peak for huge originals; header-based sizing is a later optimisation).
+/// [viaCodec] forces the web path so tests can exercise it on the VM.
+Future<DecodedPhoto> decodePhoto(
+  Uint8List bytes, {
+  int maxSide = 2048,
+  bool? viaCodec,
+}) async {
+  if (viaCodec ?? kIsWeb) return _decodeViaCodec(bytes, maxSide);
   final buffer = await ui.ImmutableBuffer.fromUint8List(bytes);
   try {
     final descriptor = await ui.ImageDescriptor.encoded(buffer);
@@ -123,5 +133,34 @@ Future<DecodedPhoto> decodePhoto(Uint8List bytes, {int maxSide = 2048}) async {
     }
   } finally {
     buffer.dispose();
+  }
+}
+
+Future<DecodedPhoto> _decodeViaCodec(Uint8List bytes, int maxSide) async {
+  final codec = await ui.instantiateImageCodec(bytes);
+  try {
+    final full = (await codec.getNextFrame()).image;
+    final w = full.width, h = full.height;
+    final longest = w > h ? w : h;
+    if (longest <= maxSide) return DecodedPhoto(full, w, h);
+    final k = maxSide / longest;
+    final tw = (w * k).round().clamp(1, maxSide);
+    final th = (h * k).round().clamp(1, maxSide);
+    final recorder = ui.PictureRecorder();
+    Canvas(recorder).drawImageRect(
+      full,
+      Rect.fromLTWH(0, 0, w.toDouble(), h.toDouble()),
+      Rect.fromLTWH(0, 0, tw.toDouble(), th.toDouble()),
+      Paint()..filterQuality = FilterQuality.high,
+    );
+    final picture = recorder.endRecording();
+    try {
+      return DecodedPhoto(await picture.toImage(tw, th), w, h);
+    } finally {
+      picture.dispose();
+      full.dispose();
+    }
+  } finally {
+    codec.dispose();
   }
 }
