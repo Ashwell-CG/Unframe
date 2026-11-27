@@ -1,0 +1,38 @@
+name: Bug report
+description: Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [Android, iOS, Chrome, Edge, Firefox, Safari, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Device, OS and browser version
+  - type: input
+    id: viewport
+    attributes:
+      label: Screen or viewport size
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove personal data first.

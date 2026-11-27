@@ -1,0 +1,31 @@
+name: Feature or task
+description: Propose a feature or a backlog task
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Workstream
+      options: [Developer A (core, engine, platform), Developer B (UI/UX), Shared contract, Docs / CI]
+    validations:
+      required: true
+  - type: input
+    id: backlog
+    attributes:
+      label: Backlog item
+      placeholder: A-03, B-02, ...
+  - type: textarea
+    id: platforms
+    attributes:
+      label: Platform impact
+      description: Android, iOS, web (desktop and mobile). Any native-only or browser-only constraint?

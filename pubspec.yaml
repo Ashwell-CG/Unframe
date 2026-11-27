@@ -1,0 +1,37 @@
+name: unframe
+description: "Unframe: create beyond boundaries. Continuous-canvas photo editor for seamless carousels."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# Pure-Dart shared core lives in packages/unframe_core and is part of this workspace.
+workspace:
+  - packages/unframe_core
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  unframe_core: any
+  flutter_riverpod: ^3.5.0
+  # Persistence: Drift runs on SQLite natively and on sqlite3.wasm (IndexedDB/OPFS) in browsers.
+  drift: ^2.35.4
+  drift_flutter: ^0.3.1
+  # Image import: file picker works on Android, iOS and web; desktop_drop adds web/desktop drag-and-drop.
+  file_selector: ^1.1.0
+  desktop_drop: '>=0.6.0 <0.9.0' # 0.9+ needs cross_file ^0.4, which file_selector does not support yet
+  # Typed browser APIs (downloads). Only imported from *_web.dart adapters.
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.0
+  drift_dev: ^2.35.0
+
+flutter:
+  uses-material-design: true
