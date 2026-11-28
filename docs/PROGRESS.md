@@ -36,12 +36,14 @@ Phase 1 pull request #1 and the `develop` to `main` pull request #2 are merged (
 | A-01 Persistent photo assets | Done, in review (PR into `develop`). IndexedDB on web, app-local files on native, SHA-256 content ids. A photo that is missing opens as a placeholder with a notice. Also fixes web photo import, which never worked in Phase 1 (`ImageDescriptor.width` is unsupported on web) |
 | A-02 Layer transform math, handles, seam snapping | Upcoming |
 | A-03 Slide operations | Upcoming |
-| A-05 Native export sink (MediaStore, Photos, share) | Upcoming |
+| A-05 Native PNG export (MediaStore, Photos, share) | Done, in review (PR into `develop`). "Save to gallery" writes each slide as PNG (Android: `Pictures/Unframe` via MediaStore; iOS: Photos, add-only), "Share" opens the native share sheet (native only; hidden on web). Typed delivery errors (cancelled, permission denied, partial failure, storage full) map to clear messages. Uses `gal` and `share_plus` (native only, behind `lib/platform/native/`) |
 | A-06 Autosave journal | Upcoming |
 | A-10 JPEG encoder | Upcoming |
 | B-02 to B-09 Editor layouts, interactions, projects and export UI | Upcoming |
 
 Checks on the A-01 branch (re-run 2026-11-27): `flutter analyze` clean, 29 app tests and 30 core tests pass. GitHub CI (reported by the verification session, not checked here): on `adda131` the push run (45959396013) and the pull_request run (45959400706) passed all three jobs (format/analyze/test, web build, Android debug APK). The earlier run on `afcd92e` (45958572062) was cancelled by the workflow's cancel-in-progress when `adda131` was pushed; that was not a failure. A-01 is PR #3.
+
+Checks on the A-05 branch (run by me, 2026-11-27): `dart format` clean, `flutter analyze` and core `dart analyze` clean, 53 app tests and 32 core tests pass; `flutter build web --release` and `flutter build apk --debug` succeed. Android emulator (API 34, AVD `scrl_re`): imported a PNG through the document picker, "Save to gallery" showed "Saved 3 slides to your gallery."; MediaStore lists `untitled-carousel-01..03.png` under `Pictures/Unframe/`; pulled slide 2 is 1080x1350 with the photo's yellow band (250,230,40) at its centre, slides 1 and 3 white. Found and fixed on device: `gal` appends the extension, so files were `x.png.png`. Share: chooser opened ("Sharing 3 images"); cancelling it left no files in `cache/unframe-share`. Web (headless Chrome, synthetic drop): button reads "Download slides", no Share button, three 1080x1350 PNG blobs captured by a download-trigger check (no saved file inspected). Not verified: iOS (no macOS here), the Android permission prompt path (API 29+ needs none), the "Share cancelled" message on device (covered by unit tests only), a completed share into a receiving app, real-device behaviour.
 
 ## Completed milestones
 
@@ -64,7 +66,7 @@ Rest of Phase 2 (editor core): see [ROADMAP.md](ROADMAP.md) and the backlogs in 
 
 ## Not verified
 
-iOS builds and Safari behaviour, physical Android devices, mobile-web export and import, release APK. Also, for A-01: Android exported PNG (the native export sink is still a stub), Edge and Firefox for the photo flow, web drag-and-drop with a real OS drag (only a synthetic drop was tried), and the browser-only IndexedDB unit tests (the Chrome test harness timed out). Details and blockers: [COMPATIBILITY.md](COMPATIBILITY.md).
+iOS builds and Safari behaviour, physical Android devices, mobile-web export and import, release APK. Also, for A-01: iOS Photos save and share (A-05, no macOS available), Edge and Firefox for the photo flow, web drag-and-drop with a real OS drag (only a synthetic drop was tried), and the browser-only IndexedDB unit tests (the Chrome test harness timed out). Details and blockers: [COMPATIBILITY.md](COMPATIBILITY.md).
 
 ## Known limits carried forward
 

@@ -113,6 +113,45 @@ abstract interface class ImageEncoder {
 }
 
 /// Delivers exported files: browser download, gallery/MediaStore, share sheet.
+///
+/// Sinks throw an [ExportDeliveryException] when delivery does not fully
+/// succeed, so the UI can say what happened instead of a generic failure.
 abstract interface class ExportSink {
   Future<void> save(List<ExportedFile> files);
+}
+
+/// Why delivering exported files did not (fully) succeed.
+sealed class ExportDeliveryException implements Exception {
+  const ExportDeliveryException(this.message);
+  final String message;
+  @override
+  String toString() => message;
+}
+
+/// The user dismissed the share sheet; nothing was delivered.
+final class ExportCancelled extends ExportDeliveryException {
+  const ExportCancelled() : super('Export cancelled');
+}
+
+/// The OS refused access to the photo library or gallery.
+final class ExportPermissionDenied extends ExportDeliveryException {
+  const ExportPermissionDenied() : super('Photo library permission denied');
+}
+
+/// Some files were delivered and the rest failed ([message] says why).
+final class ExportPartialFailure extends ExportDeliveryException {
+  const ExportPartialFailure({
+    required this.saved,
+    required this.total,
+    required String reason,
+  }) : super(reason);
+  final int saved;
+  final int total;
+}
+
+/// Nothing was delivered. [storageFull] separates "out of space" from other
+/// errors because the user can fix it.
+final class ExportDeliveryFailed extends ExportDeliveryException {
+  const ExportDeliveryFailed(super.message, {this.storageFull = false});
+  final bool storageFull;
 }

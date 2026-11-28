@@ -30,6 +30,8 @@ dependencies:
   # App-local photo storage. Native only: imported solely from lib/platform/native/,
   # web uses IndexedDB (lib/platform/web/) instead.
   path_provider: ^2.1.6
+  gal: ^3.0.1
+  share_plus: ^13.3.1
 
 dev_dependencies:
   flutter_test:
