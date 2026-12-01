@@ -14,7 +14,11 @@ final deviceCapabilitiesProvider = Provider<DeviceCapabilities>(
   (_) => detectDeviceCapabilities(),
 );
 
+/// Default delivery: gallery on native, download on web.
 final exportSinkProvider = Provider<ExportSink>((_) => createExportSink());
+
+/// Native share sheet; null where sharing is not offered (web).
+final shareSinkProvider = Provider<ExportSink?>((_) => createShareSink());
 
 final imageImporterProvider = Provider<ImageImporter>(
   (_) => const FileSelectorImageImporter(),

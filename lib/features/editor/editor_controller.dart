@@ -9,6 +9,9 @@ import '../../engine/flutter_slide_renderer.dart';
 
 const _keep = Object();
 
+/// Where exported slides go: the platform's save path or the share sheet.
+enum ExportMode { save, share }
+
 /// Longest side kept in memory for a decoded photo. Originals stay in the
 /// AssetStore for full-resolution export (Phase 2).
 const int kMaxDecodeSide = 2048;
@@ -362,10 +365,20 @@ class EditorController extends Notifier<EditorState> {
 
   // ---- export
 
-  /// Exports every slide as PNG at [scale] x 1080 px wide. Returns a message
-  /// for the UI; never throws.
-  Future<String> exportSlides(int scale) async {
+  /// Exports every slide as PNG at [scale] x 1080 px wide and delivers it per
+  /// [mode]: save (gallery on native, download on web) or share (native share
+  /// sheet). Returns a message for the UI; never throws.
+  Future<String> exportSlides(
+    int scale, {
+    ExportMode mode = ExportMode.save,
+  }) async {
     final caps = ref.read(deviceCapabilitiesProvider);
+    final shareSink = mode == ExportMode.share
+        ? ref.read(shareSinkProvider)
+        : null;
+    if (mode == ExportMode.share && shareSink == null) {
+      return 'Sharing is not available on this device.';
+    }
     await _assetsLoading; // never export while photos are still loading
     try {
       final n = await ref
@@ -374,13 +387,39 @@ class EditorController extends Notifier<EditorState> {
             state.document,
             ExportOptions(slideWidthPx: 1080 * scale, format: ExportFormat.png),
             limits: caps.isWeb ? ExportLimits.mobileWeb : ExportLimits.native,
+            sink: shareSink,
           );
+      final done = switch (mode) {
+        ExportMode.share => 'Opened the share sheet with $n slides',
+        ExportMode.save =>
+          caps.isWeb
+              ? 'Downloaded $n slides'
+              : 'Saved $n slides to your gallery',
+      };
       final missing = state.missingAssets.length;
       return missing == 0
-          ? 'Exported $n slides'
-          : 'Exported $n slides. $missing missing photo(s) were exported as placeholders.';
+          ? '$done.'
+          : '$done. $missing missing photo(s) were exported as placeholders.';
     } on ExportLimitException catch (e) {
       return e.toString();
+    } on ExportDeliveryException catch (e) {
+      return switch (e) {
+        ExportCancelled() =>
+          mode == ExportMode.share
+              ? 'Share cancelled. Nothing was sent.'
+              : 'Export cancelled.',
+        ExportPermissionDenied() =>
+          'Unframe needs permission to save to your photo library. '
+              'Allow it in Settings, then try again.',
+        ExportPartialFailure(:final saved, :final total, :final message) =>
+          'Only $saved of $total slides were saved; '
+              'the rest failed because $message.',
+        ExportDeliveryFailed(:final message, :final storageFull) =>
+          storageFull
+              ? 'Not enough storage to save the slides. '
+                    'Free some space and try again.'
+              : 'Export failed: $message.',
+      };
     } on UnsupportedError catch (e) {
       return e.message ?? 'Not supported on this platform yet';
     } on Object catch (e) {

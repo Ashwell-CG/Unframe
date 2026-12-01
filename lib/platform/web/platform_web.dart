@@ -22,6 +22,9 @@ DeviceCapabilities detectDeviceCapabilities() {
 
 ExportSink createExportSink() => const DownloadExportSink();
 
+/// No share sink on web: downloads are the delivery path there.
+ExportSink? createShareSink() => null;
+
 /// Photos live in IndexedDB (project JSON stays in localStorage for now).
 AssetStore createAssetStore() => IndexedDbAssetStore();
 

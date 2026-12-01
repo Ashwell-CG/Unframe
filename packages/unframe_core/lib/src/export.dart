@@ -150,11 +150,14 @@ class ExportEngine {
   final ExportSink sink;
 
   /// Returns the number of files delivered. [onProgress] gets (done, total).
+  /// [sink] overrides the default destination, so one render-and-encode
+  /// pipeline serves both saving and sharing.
   Future<int> run(
     UnframeDocument doc,
     ExportOptions options, {
     ExportLimits limits = ExportLimits.native,
     void Function(int done, int total)? onProgress,
+    ExportSink? sink,
   }) async {
     final plan = ExportPlan.build(doc, options, limits: limits);
     final files = <ExportedFile>[];
@@ -174,7 +177,7 @@ class ExportEngine {
       );
       onProgress?.call(files.length, plan.slides.length);
     }
-    await sink.save(files);
+    await (sink ?? this.sink).save(files);
     return files.length;
   }
 }
