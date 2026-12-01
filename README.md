@@ -6,190 +6,61 @@
 
 <p align="center"><strong>Create beyond boundaries.</strong></p>
 
-A mobile photo editor designed for continuous canvas editing, seamless carousel creation, intuitive image manipulation and high-resolution export.
+Unframe is a Flutter photo editor for making seamless carousels on one continuous canvas. Place photos, text and shapes across slide boundaries, then export the canvas as individual PNGs that line up when swiped.
 
-![Status](https://img.shields.io/badge/status-research%20%26%20design-lightgrey)
-![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20(planned)-lightgrey)
-![Stack](https://img.shields.io/badge/stack-Flutter%20%2B%20Rust%20(proposed)-blue)
-![Docs](https://img.shields.io/badge/docs-Markdown%20%2B%20Mermaid-informational)
+## Project status
 
-Category: Mobile Photo Editing & Creative Design
+**Phase 1 is complete. Phase 2 is in progress.** The foundation and photo persistence are on `main`. Native PNG export is on `develop` and is included in the open release pull request. [Native export PR #5](https://github.com/Ashwell-CG/Unframe/pull/5) · [Release PR #6](https://github.com/Ashwell-CG/Unframe/pull/6)
 
----
+| Phase | Status | Scope |
+| --- | --- | --- |
+| 1. Foundation | Complete | Flutter app, shared Dart core, responsive editor shell, rendering, platform adapters and CI |
+| 2. Editor core | In progress | Photo import, persistence and PNG export are implemented. Layer resizing, rotation and snapping, fuller slide management, autosave recovery and editor interactions are still ahead |
+| 3. Photo editing | Planned | Non-destructive adjustments and filters |
+| 4. Templates and grids | Planned | Original templates, placeholders and resizable grids |
+| 5. Text and typography | Planned | Rich text, fonts and styling |
+| 6. Masks and cut-outs | Planned | Shape masks, manual erase and background removal |
+| 7. Storage and export | Planned | More durable web storage, JPEG and higher-resolution export |
+| 8. Performance | Planned | Move heavy image processing off the UI thread and evaluate Rust |
+| 9. Release | Planned | Signing, store listings and web hosting |
 
-## Overview
+See the [roadmap](docs/ROADMAP.md) and [development tracker](docs/PROGRESS.md) for details.
 
-Unframe is an independently engineered mobile editor for building multi-slide posts on a single continuous canvas. Images, text and shapes can sit across slide boundaries. On export, the canvas is cut into individually sized images that line up seamlessly when swiped.
+## What works today
 
-The project is in its **research and design phase**. This repository holds the engineering groundwork: platform research, an architecture design, a document schema and export algorithms. **No application code has been written yet.**
+- **Canvas editing.** Add shapes, text and slides, drag elements, undo edits and export the carousel as per-slide PNGs.
+- **Photo persistence.** Reopen projects with imported photos after a Chrome reload or an Android app restart. Web stores photos in IndexedDB, and native uses app-private files.
+- **Web export.** Download slide PNGs from the editor. The flow was checked in Chrome.
+- **Native export on `develop`.** Saving PNGs to the Android gallery and opening the share sheet were checked on an Android emulator. The iOS Photos and sharing paths are implemented and still need build and device verification. [Native export verification](https://github.com/Ashwell-CG/Unframe/pull/5)
 
-## Problem and motivation
+## Run locally
 
-Carousel posts are usually designed one slide at a time, so layouts that flow across slides need manual alignment and cropping. Unframe treats the whole carousel as one canvas:
-
-- Content that crosses a seam is drawn once and split precisely at export, with no manual slicing.
-- Backgrounds and gradients are defined in world space, so they continue across slides.
-- One document format describes both templates and user projects.
-- Export renders each slide at full resolution, independently of screen size.
-
-## Feature status
-
-### Completed (in this repository)
-
-| Area | Deliverable |
-|---|---|
-| Platform research | Static and runtime study of how a shipped Android carousel editor implements canvas, segmentation, GPU filters, undo and persistence ([analysis/](analysis/)) |
-| Architecture design | Component, rendering-pipeline and data-flow design for Unframe ([analysis/05-architecture/architecture.md](analysis/05-architecture/architecture.md)) |
-| Document schema | Draft resolution-independent JSON schema for projects and templates (same file, section 6) |
-| Export algorithm | Per-slide offscreen render and encode design (same file, section 8) |
-| Core pseudocode | Gesture routing, seam snapping, GPU photo pipeline, undo/redo, slide add/remove (same file, section 9) |
-| Tooling | Small Python helpers used during research ([analysis/scripts/](analysis/scripts/)) |
-
-### Planned (not implemented)
-
-- Continuous multi-slide canvas with pan, zoom and per-layer transforms
-- Seamless carousel export at configurable resolution
-- Image layers with crop, flip, rounded and shaped clipping, and masks
-- Text layers with rich styling and per-line backgrounds
-- Non-destructive adjustments (exposure, contrast, saturation, LUT filters, blur) on the GPU
-- Undo/redo
-- Project persistence with autosave
-- Templates built on the same document format
-
-## Technology
-
-### Used in this repository
-
-| Purpose | Tool |
-|---|---|
-| Documentation | Markdown, Mermaid |
-| Research tooling | JADX 1.5.7, Apktool 3.0.3, Android SDK emulator |
-| Helper scripts | Python 3 (standard library only) |
-
-### Proposed application stack
-
-A recommendation has been drafted ([analysis/06-recommendations/phase6-stack-recommendations.md](analysis/06-recommendations/phase6-stack-recommendations.md)) after comparing Kotlin, Flutter, React Native, Swift, Skia and Rust. None of it has been built yet, and it may change once prototyping starts.
-
-**Primary: Flutter UI with a Rust imaging core.** Alternative: Kotlin Multiplatform for the shared model and storage, with Compose on Android and SwiftUI/Metal on iOS, if native feel matters more than a single codebase.
-
-| Layer | Proposed choice |
-|---|---|
-| UI shell | Flutter 3.x (Impeller), Riverpod or Bloc |
-| Editor canvas | Custom `RenderBox` / `CustomPainter` over an immutable document |
-| Photo pipeline | Rust on `wgpu` (WGSL compute shaders), bridged with `flutter_rust_bridge` |
-| Resampling and decode | `fast_image_resize`, `image`, `zune-jpeg`; `libheif` / `libavif` for HEIC/AVIF |
-| Text | Flutter `Paragraph` with styled runs and per-line backgrounds |
-| Persistence | Document files (`doc.json`, journal, content-addressed assets) plus a SQLite index (`drift`) |
-| Export | One offscreen `PictureRecorder` per slide, encoded to JPEG/PNG and written in slide order |
-| Background removal | On-device: Apple Vision (iOS), ML Kit Subject Segmentation (Android), or a licensed ONNX model |
-
-## Architecture (design)
-
-The diagrams below describe the planned design, not running code.
-
-### System overview
-
-```mermaid
-flowchart LR
-    UI[Editor UI] --> VM[Editor state]
-    VM --> DOC[(Document model<br/>JSON, versioned)]
-    VM --> HIST[Undo / redo history]
-    DOC --> R[Canvas renderer]
-    R --> GPU[GPU photo pipeline]
-    DOC --> STORE[(Project store<br/>SQLite + asset files)]
-    DOC --> EXP[Carousel exporter]
-    EXP --> R
-    EXP --> OUT[Slide images<br/>01..N]
-```
-
-### Coordinate model
-
-All geometry is stored in units of one slide width. Slide `i` covers the world rectangle `[i, i + 1) × [0, h/w)`. This keeps documents resolution-independent: the same file renders on screen at any zoom and exports at any target width.
-
-### Export pipeline
-
-```mermaid
-flowchart TD
-    A[Document] --> B[Resolve assets at export scale]
-    B --> C{For each slide i}
-    C --> D[Allocate offscreen surface<br/>slideWidthPx × slideHeightPx]
-    D --> E[Scale world→px, translate by −i]
-    E --> F[Draw background in world space]
-    F --> G[Draw layers intersecting slide i, in z-order]
-    G --> H[Encode JPEG/PNG, zero-padded name]
-    H --> I[Release surface]
-    I --> C
-    C -->|done| J[Write files in order to the gallery]
-```
-
-Export reuses the on-screen renderer, so what you see is what you export. Only one slide surface is held in memory at a time.
-
-### Rendering and image processing
-
-Photo adjustments are designed as a non-destructive list of operations stored on each image layer. The list is evaluated on the GPU with cached intermediate results and re-run only from the first changed step. See [architecture.md, section 9.3](analysis/05-architecture/architecture.md).
-
-## Repository structure
-
-```text
-.
-├── README.md
-├── analysis/
-│   ├── 01-environment/      # research environment and target inspection
-│   ├── 02-static/           # static-analysis findings (dependency, native-library and schema notes)
-│   ├── 03-core/             # core engineering study: canvas, export, undo, GPU, persistence
-│   ├── 04-dynamic/          # runtime observations from an emulator
-│   ├── 05-architecture/     # Unframe architecture, schema, export design, pseudocode
-│   ├── 06-recommendations/  # technology stack evaluation and recommendation
-│   └── scripts/             # Python research helpers
-└── .claude/                 # local automation (repository sync hook)
-```
-
-## Setup
-
-There is no application to build yet. To read the documentation:
+Install Flutter and use the project’s [setup guide](docs/SETUP.md) for the supported version and Android toolchain.
 
 ```bash
 git clone https://github.com/Ashwell-CG/Unframe.git
 cd Unframe
+git switch develop
+flutter pub get
+flutter run -d chrome
 ```
 
-The helper scripts need Python 3 and nothing else:
+For Android, start an emulator, run `flutter devices`, then run `flutter run -d <device-id>` with the emulator ID.
 
-```bash
-# Print printable strings matching a regex from binary files
-python -I analysis/scripts/strs.py '<regex>' <file> [<file> ...]
+## Technology
 
-# Extract serializer field names from decompiled sources (file list on stdin)
-grep -rlE '<pattern>' <sources-dir> | python -I analysis/scripts/serfields.py <sources-dir> <out.json>
-```
+Flutter and Riverpod power the app. A pure Dart package holds the document model and editor contracts, and the Flutter renderer serves both the canvas and export. Platform adapters handle storage and file delivery. See the [architecture](docs/ARCHITECTURE.md).
 
-## Development status
+## Contribute
 
-| Phase | State |
-|---|---|
-| Research | Done |
-| Architecture and schema design | Draft complete |
-| Technology stack | Recommendation drafted, not final |
-| Prototype: canvas and export | Not started |
-| Editing features | Not started |
-| Public release | Not started |
+**Anyone is welcome to contribute.** Bug reports, documentation improvements, tests, accessibility feedback and code contributions are all welcome.
 
-## Roadmap
+1. Browse [GitHub Issues](https://github.com/Ashwell-CG/Unframe/issues) and the [development backlogs](docs/backlog/) for work you can pick up. For a bug, include the platform, steps to reproduce it and what you expected to happen.
+2. Fork the repository and create a branch from the latest `develop`. For larger changes, discuss the scope in an issue first.
+3. Run the relevant checks, then open a pull request targeting `develop`. Explain what changed and how you verified it.
 
-1. Finalise the technology stack and the rendering backend.
-2. Build a prototype with a continuous canvas, image layers and seamless export.
-3. Add document persistence with autosave and undo/redo.
-4. Add the GPU adjustment pipeline and LUT filters.
-5. Add text layers and typography.
-6. Add masks, shapes and templates.
-
-## Known limitations
-
-- No application code exists yet. Every feature listed under "Planned" is unimplemented.
-- The architecture and schema are drafts and will change during prototyping.
-- Research findings come from static analysis of obfuscated code and a single emulator session, so parts of them are inferred rather than confirmed. Findings in the phase 1–3 documents are labelled VERIFIED, INFERRED or UNKNOWN.
-- No performance numbers have been measured for Unframe.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch conventions, checks and review guidelines.
 
 ## Author
 
-Ashwell. GitHub: [Ashwell-CG](https://github.com/Ashwell-CG)
+[Ashwell](https://github.com/Ashwell-CG)
